@@ -1,0 +1,73 @@
+# Daily life · 63 motions
+
+[← All categories](index.md) · [Nicktry Motion](../README.md) · [中文](daily-life.zh-CN.md)
+
+Select a thumbnail to open the MP4 preview. Use the transparent WebM in your edit or give the motion ID to your AI editor.
+
+| Preview | Motion and ID |
+| --- | --- |
+| [<img src="../motions/posters/DB-R14-1.webp" width="224" alt="Smell fresh vegetables">](../motions/previews/DB-R14-1.mp4) | **Smell fresh vegetables**<br>`DB-R14-1`<br>[Transparent WebM](../motions/clips/DB-R14-1.webm) |
+| [<img src="../motions/posters/DB-R14-2.webp" width="224" alt="Bring groceries home">](../motions/previews/DB-R14-2.mp4) | **Bring groceries home**<br>`DB-R14-2`<br>[Transparent WebM](../motions/clips/DB-R14-2.webm) |
+| [<img src="../motions/posters/DB-R14-3.webp" width="224" alt="Toss a stir-fry">](../motions/previews/DB-R14-3.mp4) | **Toss a stir-fry**<br>`DB-R14-3`<br>[Transparent WebM](../motions/clips/DB-R14-3.webm) |
+| [<img src="../motions/posters/DB-R14-4.webp" width="224" alt="Taste and nod">](../motions/previews/DB-R14-4.mp4) | **Taste and nod**<br>`DB-R14-4`<br>[Transparent WebM](../motions/clips/DB-R14-4.webm) |
+| [<img src="../motions/posters/DB-LIFE02-1.webp" width="224" alt="Chop vegetables">](../motions/previews/DB-LIFE02-1.mp4) | **Chop vegetables**<br>`DB-LIFE02-1`<br>[Transparent WebM](../motions/clips/DB-LIFE02-1.webm) |
+| [<img src="../motions/posters/DB-LIFE02-2.webp" width="224" alt="Present the dish">](../motions/previews/DB-LIFE02-2.mp4) | **Present the dish**<br>`DB-LIFE02-2`<br>[Transparent WebM](../motions/clips/DB-LIFE02-2.webm) |
+| [<img src="../motions/posters/DB-LIFE02-3.webp" width="224" alt="Savor the aroma">](../motions/previews/DB-LIFE02-3.mp4) | **Savor the aroma**<br>`DB-LIFE02-3`<br>[Transparent WebM](../motions/clips/DB-LIFE02-3.webm) |
+| [<img src="../motions/posters/DB-LIFE02-4.webp" width="224" alt="Wipe the plate clean">](../motions/previews/DB-LIFE02-4.mp4) | **Wipe the plate clean**<br>`DB-LIFE02-4`<br>[Transparent WebM](../motions/clips/DB-LIFE02-4.webm) |
+| [<img src="../motions/posters/DB-LIFE03-1.webp" width="224" alt="Stop the shopping cart">](../motions/previews/DB-LIFE03-1.mp4) | **Stop the shopping cart**<br>`DB-LIFE03-1`<br>[Transparent WebM](../motions/clips/DB-LIFE03-1.webm) |
+| [<img src="../motions/posters/DB-LIFE03-2.webp" width="224" alt="Pick up and compare prices">](../motions/previews/DB-LIFE03-2.mp4) | **Pick up and compare prices**<br>`DB-LIFE03-2`<br>[Transparent WebM](../motions/clips/DB-LIFE03-2.webm) |
+| [<img src="../motions/posters/DB-LIFE03-3.webp" width="224" alt="Too full to move">](../motions/previews/DB-LIFE03-3.mp4) | **Too full to move**<br>`DB-LIFE03-3`<br>[Transparent WebM](../motions/clips/DB-LIFE03-3.webm) |
+| [<img src="../motions/posters/DB-LIFE03-4.webp" width="224" alt="Enjoy a grilled skewer">](../motions/previews/DB-LIFE03-4.mp4) | **Enjoy a grilled skewer**<br>`DB-LIFE03-4`<br>[Transparent WebM](../motions/clips/DB-LIFE03-4.webm) |
+| [<img src="../motions/posters/DB-LIFE05-1.webp" width="224" alt="Carry heavy groceries">](../motions/previews/DB-LIFE05-1.mp4) | **Carry heavy groceries**<br>`DB-LIFE05-1`<br>[Transparent WebM](../motions/clips/DB-LIFE05-1.webm) |
+| [<img src="../motions/posters/DB-LIFE05-2.webp" width="224" alt="Compare two weights">](../motions/previews/DB-LIFE05-2.mp4) | **Compare two weights**<br>`DB-LIFE05-2`<br>[Transparent WebM](../motions/clips/DB-LIFE05-2.webm) |
+| [<img src="../motions/posters/DB-LIFE05-3.webp" width="224" alt="Dust off flour">](../motions/previews/DB-LIFE05-3.mp4) | **Dust off flour**<br>`DB-LIFE05-3`<br>[Transparent WebM](../motions/clips/DB-LIFE05-3.webm) |
+| [<img src="../motions/posters/DB-LIFE05-4.webp" width="224" alt="Get ready to cook">](../motions/previews/DB-LIFE05-4.mp4) | **Get ready to cook**<br>`DB-LIFE05-4`<br>[Transparent WebM](../motions/clips/DB-LIFE05-4.webm) |
+| [<img src="../motions/posters/DB-LIFE06-1.webp" width="224" alt="Where is it?">](../motions/previews/DB-LIFE06-1.mp4) | **Where is it?**<br>`DB-LIFE06-1`<br>[Transparent WebM](../motions/clips/DB-LIFE06-1.webm) |
+| [<img src="../motions/posters/DB-LIFE06-2.webp" width="224" alt="Scan to pay">](../motions/previews/DB-LIFE06-2.mp4) | **Scan to pay**<br>`DB-LIFE06-2`<br>[Transparent WebM](../motions/clips/DB-LIFE06-2.webm) |
+| [<img src="../motions/posters/DB-LIFE06-3.webp" width="224" alt="First sip of iced drink">](../motions/previews/DB-LIFE06-3.mp4) | **First sip of iced drink**<br>`DB-LIFE06-3`<br>[Transparent WebM](../motions/clips/DB-LIFE06-3.webm) |
+| [<img src="../motions/posters/DB-LIFE06-4.webp" width="224" alt="Pain at checkout">](../motions/previews/DB-LIFE06-4.mp4) | **Pain at checkout**<br>`DB-LIFE06-4`<br>[Transparent WebM](../motions/clips/DB-LIFE06-4.webm) |
+| [<img src="../motions/posters/DB-LIFE09-3.webp" width="224" alt="Guard against the crowd">](../motions/previews/DB-LIFE09-3.mp4) | **Guard against the crowd**<br>`DB-LIFE09-3`<br>[Transparent WebM](../motions/clips/DB-LIFE09-3.webm) |
+| [<img src="../motions/posters/DB-LIFE10-2.webp" width="224" alt="Doze while waiting">](../motions/previews/DB-LIFE10-2.mp4) | **Doze while waiting**<br>`DB-LIFE10-2`<br>[Transparent WebM](../motions/clips/DB-LIFE10-2.webm) |
+| [<img src="../motions/posters/DB-LIFE10-3.webp" width="224" alt="Brake suddenly">](../motions/previews/DB-LIFE10-3.mp4) | **Brake suddenly**<br>`DB-LIFE10-3`<br>[Transparent WebM](../motions/clips/DB-LIFE10-3.webm) |
+| [<img src="../motions/posters/DB-LIFE10-4.webp" width="224" alt="Hail a cab">](../motions/previews/DB-LIFE10-4.mp4) | **Hail a cab**<br>`DB-LIFE10-4`<br>[Transparent WebM](../motions/clips/DB-LIFE10-4.webm) |
+| [<img src="../motions/posters/DB-LIFE11-1.webp" width="224" alt="Pedal hard">](../motions/previews/DB-LIFE11-1.mp4) | **Pedal hard**<br>`DB-LIFE11-1`<br>[Transparent WebM](../motions/clips/DB-LIFE11-1.webm) |
+| [<img src="../motions/posters/DB-LIFE11-3.webp" width="224" alt="Put on a helmet">](../motions/previews/DB-LIFE11-3.mp4) | **Put on a helmet**<br>`DB-LIFE11-3`<br>[Transparent WebM](../motions/clips/DB-LIFE11-3.webm) |
+| [<img src="../motions/posters/DB-LIFE11-4.webp" width="224" alt="Check watch and hurry">](../motions/previews/DB-LIFE11-4.mp4) | **Check watch and hurry**<br>`DB-LIFE11-4`<br>[Transparent WebM](../motions/clips/DB-LIFE11-4.webm) |
+| [<img src="../motions/posters/DB-LIFE15-1.webp" width="224" alt="Smile at the phone">](../motions/previews/DB-LIFE15-1.mp4) | **Smile at the phone**<br>`DB-LIFE15-1`<br>[Transparent WebM](../motions/clips/DB-LIFE15-1.webm) |
+| [<img src="../motions/posters/DB-LIFE15-2.webp" width="224" alt="Use phone with both hands">](../motions/previews/DB-LIFE15-2.mp4) | **Use phone with both hands**<br>`DB-LIFE15-2`<br>[Transparent WebM](../motions/clips/DB-LIFE15-2.webm) |
+| [<img src="../motions/posters/DB-LIFE15-3.webp" width="224" alt="Tilt head at phone">](../motions/previews/DB-LIFE15-3.mp4) | **Tilt head at phone**<br>`DB-LIFE15-3`<br>[Transparent WebM](../motions/clips/DB-LIFE15-3.webm) |
+| [<img src="../motions/posters/DB-LIFE15-4.webp" width="224" alt="Raise the phone">](../motions/previews/DB-LIFE15-4.mp4) | **Raise the phone**<br>`DB-LIFE15-4`<br>[Transparent WebM](../motions/clips/DB-LIFE15-4.webm) |
+| [<img src="../motions/posters/DB-LIFE16-2.webp" width="224" alt="Lean back and scroll">](../motions/previews/DB-LIFE16-2.mp4) | **Lean back and scroll**<br>`DB-LIFE16-2`<br>[Transparent WebM](../motions/clips/DB-LIFE16-2.webm) |
+| [<img src="../motions/posters/DB-LIFE17-1.webp" width="224" alt="Hug a pillow, zone out">](../motions/previews/DB-LIFE17-1.mp4) | **Hug a pillow, zone out**<br>`DB-LIFE17-1`<br>[Transparent WebM](../motions/clips/DB-LIFE17-1.webm) |
+| [<img src="../motions/posters/DB-LIFE17-2.webp" width="224" alt="Weekend yawn">](../motions/previews/DB-LIFE17-2.mp4) | **Weekend yawn**<br>`DB-LIFE17-2`<br>[Transparent WebM](../motions/clips/DB-LIFE17-2.webm) |
+| [<img src="../motions/posters/DB-LIFE17-3.webp" width="224" alt="Sleep through the alarm">](../motions/previews/DB-LIFE17-3.mp4) | **Sleep through the alarm**<br>`DB-LIFE17-3`<br>[Transparent WebM](../motions/clips/DB-LIFE17-3.webm) |
+| [<img src="../motions/posters/DB-LIFE17-4.webp" width="224" alt="Morning shoulder stretch">](../motions/previews/DB-LIFE17-4.mp4) | **Morning shoulder stretch**<br>`DB-LIFE17-4`<br>[Transparent WebM](../motions/clips/DB-LIFE17-4.webm) |
+| [<img src="../motions/posters/DB-LIFE18-1.webp" width="224" alt="Rub sleepy eyes">](../motions/previews/DB-LIFE18-1.mp4) | **Rub sleepy eyes**<br>`DB-LIFE18-1`<br>[Transparent WebM](../motions/clips/DB-LIFE18-1.webm) |
+| [<img src="../motions/posters/DB-LIFE18-2.webp" width="224" alt="Wake up with tea">](../motions/previews/DB-LIFE18-2.mp4) | **Wake up with tea**<br>`DB-LIFE18-2`<br>[Transparent WebM](../motions/clips/DB-LIFE18-2.webm) |
+| [<img src="../motions/posters/DB-LIFE18-3.webp" width="224" alt="Cup face, then sit up">](../motions/previews/DB-LIFE18-3.mp4) | **Cup face, then sit up**<br>`DB-LIFE18-3`<br>[Transparent WebM](../motions/clips/DB-LIFE18-3.webm) |
+| [<img src="../motions/posters/DB-LIFE18-4.webp" width="224" alt="Give up and slump">](../motions/previews/DB-LIFE18-4.mp4) | **Give up and slump**<br>`DB-LIFE18-4`<br>[Transparent WebM](../motions/clips/DB-LIFE18-4.webm) |
+| [<img src="../motions/posters/DB-LIFE25-1.webp" width="224" alt="Tense gaming moment">](../motions/previews/DB-LIFE25-1.mp4) | **Tense gaming moment**<br>`DB-LIFE25-1`<br>[Transparent WebM](../motions/clips/DB-LIFE25-1.webm) |
+| [<img src="../motions/posters/DB-LIFE25-2.webp" width="224" alt="Lean into a turn">](../motions/previews/DB-LIFE25-2.mp4) | **Lean into a turn**<br>`DB-LIFE25-2`<br>[Transparent WebM](../motions/clips/DB-LIFE25-2.webm) |
+| [<img src="../motions/posters/DB-LIFE25-3.webp" width="224" alt="Mash the buttons">](../motions/previews/DB-LIFE25-3.mp4) | **Mash the buttons**<br>`DB-LIFE25-3`<br>[Transparent WebM](../motions/clips/DB-LIFE25-3.webm) |
+| [<img src="../motions/posters/DB-LIFE25-4.webp" width="224" alt="Beat the level">](../motions/previews/DB-LIFE25-4.mp4) | **Beat the level**<br>`DB-LIFE25-4`<br>[Transparent WebM](../motions/clips/DB-LIFE25-4.webm) |
+| [<img src="../motions/posters/DB-LIFE26-1.webp" width="224" alt="Lose the game">](../motions/previews/DB-LIFE26-1.mp4) | **Lose the game**<br>`DB-LIFE26-1`<br>[Transparent WebM](../motions/clips/DB-LIFE26-1.webm) |
+| [<img src="../motions/posters/DB-LIFE26-2.webp" width="224" alt="Slap thigh in frustration">](../motions/previews/DB-LIFE26-2.mp4) | **Slap thigh in frustration**<br>`DB-LIFE26-2`<br>[Transparent WebM](../motions/clips/DB-LIFE26-2.webm) |
+| [<img src="../motions/posters/DB-LIFE26-3.webp" width="224" alt="Pop open a can">](../motions/previews/DB-LIFE26-3.mp4) | **Pop open a can**<br>`DB-LIFE26-3`<br>[Transparent WebM](../motions/clips/DB-LIFE26-3.webm) |
+| [<img src="../motions/posters/DB-LIFE26-4.webp" width="224" alt="Drink ice-cold soda">](../motions/previews/DB-LIFE26-4.mp4) | **Drink ice-cold soda**<br>`DB-LIFE26-4`<br>[Transparent WebM](../motions/clips/DB-LIFE26-4.webm) |
+| [<img src="../motions/posters/DB-LIFE09-1.webp" width="224" alt="Raise a ring overhead">](../motions/previews/DB-LIFE09-1.mp4) | **Raise a ring overhead**<br>`DB-LIFE09-1`<br>[Transparent WebM](../motions/clips/DB-LIFE09-1.webm) |
+| [<img src="../motions/posters/DB-LIFE09-2.webp" width="224" alt="Reach forward to signal">](../motions/previews/DB-LIFE09-2.mp4) | **Reach forward to signal**<br>`DB-LIFE09-2`<br>[Transparent WebM](../motions/clips/DB-LIFE09-2.webm) |
+| [<img src="../motions/posters/DB-LIFE09-4.webp" width="224" alt="Jog forward">](../motions/previews/DB-LIFE09-4.mp4) | **Jog forward**<br>`DB-LIFE09-4`<br>[Transparent WebM](../motions/clips/DB-LIFE09-4.webm) |
+| [<img src="../motions/posters/DB-LIFE11-2.webp" width="224" alt="Stand holding handlebars">](../motions/previews/DB-LIFE11-2.mp4) | **Stand holding handlebars**<br>`DB-LIFE11-2`<br>[Transparent WebM](../motions/clips/DB-LIFE11-2.webm) |
+| [<img src="../motions/posters/DB-LIFE13-1.webp" width="224" alt="Pick up the keys">](../motions/previews/DB-LIFE13-1.mp4) | **Pick up the keys**<br>`DB-LIFE13-1`<br>[Transparent WebM](../motions/clips/DB-LIFE13-1.webm) |
+| [<img src="../motions/posters/DB-LIFE13-2.webp" width="224" alt="Peek through the doorway">](../motions/previews/DB-LIFE13-2.mp4) | **Peek through the doorway**<br>`DB-LIFE13-2`<br>[Transparent WebM](../motions/clips/DB-LIFE13-2.webm) |
+| [<img src="../motions/posters/DB-LIFE13-3.webp" width="224" alt="Peek from behind door">](../motions/previews/DB-LIFE13-3.mp4) | **Peek from behind door**<br>`DB-LIFE13-3`<br>[Transparent WebM](../motions/clips/DB-LIFE13-3.webm) |
+| [<img src="../motions/posters/DB-LIFE13-4.webp" width="224" alt="Take a stretch">](../motions/previews/DB-LIFE13-4.mp4) | **Take a stretch**<br>`DB-LIFE13-4`<br>[Transparent WebM](../motions/clips/DB-LIFE13-4.webm) |
+| [<img src="../motions/posters/DB-LIFE16-1.webp" width="224" alt="Sit and wait">](../motions/previews/DB-LIFE16-1.mp4) | **Sit and wait**<br>`DB-LIFE16-1`<br>[Transparent WebM](../motions/clips/DB-LIFE16-1.webm) |
+| [<img src="../motions/posters/DB-LIFE16-3.webp" width="224" alt="Sit cross-legged with phone">](../motions/previews/DB-LIFE16-3.mp4) | **Sit cross-legged with phone**<br>`DB-LIFE16-3`<br>[Transparent WebM](../motions/clips/DB-LIFE16-3.webm) |
+| [<img src="../motions/posters/DB-LIFE16-4.webp" width="224" alt="Pocket phone and stretch">](../motions/previews/DB-LIFE16-4.mp4) | **Pocket phone and stretch**<br>`DB-LIFE16-4`<br>[Transparent WebM](../motions/clips/DB-LIFE16-4.webm) |
+| [<img src="../motions/posters/JM-Q09-1.webp" width="224" alt="Pick up briefcase and go">](../motions/previews/JM-Q09-1.mp4) | **Pick up briefcase and go**<br>`JM-Q09-1`<br>[Transparent WebM](../motions/clips/JM-Q09-1.webm) |
+| [<img src="../motions/posters/JM-Q09-2.webp" width="224" alt="Sit and read documents">](../motions/previews/JM-Q09-2.mp4) | **Sit and read documents**<br>`JM-Q09-2`<br>[Transparent WebM](../motions/clips/JM-Q09-2.webm) |
+| [<img src="../motions/posters/JM-Q09-3.webp" width="224" alt="Write and close notebook">](../motions/previews/JM-Q09-3.mp4) | **Write and close notebook**<br>`JM-Q09-3`<br>[Transparent WebM](../motions/clips/JM-Q09-3.webm) |
+| [<img src="../motions/posters/JM-Q09-4.webp" width="224" alt="Check phone, put it away">](../motions/previews/JM-Q09-4.mp4) | **Check phone, put it away**<br>`JM-Q09-4`<br>[Transparent WebM](../motions/clips/JM-Q09-4.webm) |
+
+[← All categories](index.md) · [Nicktry Motion](../README.md) · [中文](daily-life.zh-CN.md)

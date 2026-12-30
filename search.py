@@ -10,6 +10,36 @@ ROOT = Path(__file__).resolve().parent
 MOTIONS = ROOT / "motions"
 CATALOG = MOTIONS / "catalog.json"
 
+# Prefer a specific, short reaction to an incidental keyword match.
+# These are labels in the bilingual catalog. Exact IDs and longer queries stay literal.
+REACTIONS = {
+    "高兴 开心 快乐 喜悦 happy cheerful delighted": ("开心鼓掌", "眯眼笑", "举拳跳起欢呼"),
+    "鼓掌 拍手 拍掌 clap applause clapping": ("开心鼓掌", "笑着鼓掌"),
+    "很高兴 高兴得直鼓掌 高兴鼓掌 高兴地鼓掌 开心地鼓掌": ("开心鼓掌", "笑着鼓掌"),
+    "兴奋 欢呼 庆祝 excited cheer celebrate": ("举拳跳起欢呼", "开心拍掌"),
+    "难过 伤心 悲伤 失落 沮丧 sad upset disappointed": ("垂头泄气", "委屈决堤"),
+    "哭 大哭 流泪 crying cry": ("委屈决堤",),
+    "生气 愤怒 angry furious": ("瞪眼咬牙",),
+    "疑惑 困惑 懵 confused puzzled": ("歪头疑惑", "歪头瞪眼"),
+    "震惊 惊讶 吃惊 surprised shocked": ("惊讶抱头", "张嘴惊讶"),
+    "心疼 肉疼 wince": ("闭眼心疼",),
+    "搞笑 好笑 偷笑 funny laugh giggle": ("转头偷笑", "忍笑转头"),
+    "无奈 摊手 shrug": ("摊手无奈",),
+    "打招呼 挥手 招手 hello hi wave waving": ("挥手招呼",),
+    "点赞 赞 赞同": ("举手点赞", "双手点赞", "歪头点赞"),
+}
+PREFERRED = {alias: labels for names, labels in REACTIONS.items() for alias in names.split()}
+
+
+def normalize(words):
+    phrase = " ".join(words).strip("。！!?.？")
+    # Remove only generic wrappers. Keep qualifiers such as an outfit or a prop.
+    phrase = re.sub(r"^(?:一个|来个|加个|给我加个|来一个|加一个)", "", phrase)
+    phrase = re.sub(r"(?:的)?(?:小人|表情|反应|动效|特效)$", "", phrase)
+    phrase = re.sub(r"^(?:a |an )", "", phrase)
+    phrase = re.sub(r" (?:character|reaction|sticker|animation)$", "", phrase)
+    return phrase.split() or words
+
 
 def localized(entry, field, lang):
     if lang == "en" and entry.get(field + "En"):
@@ -70,25 +100,35 @@ def lookup(actions, words, limit, lang):
             raise ValueError(msg + " · " + ", ".join(missing))
         return [selection(*index[w], lang) for w in words]
 
+    words = normalize(words)
     hits = []
     query = " ".join(words)
+    preferred = PREFERRED.get(query, ())
     for action in actions:
         candidates = [(None, list(variants(action, "title")))]
         candidates.extend((p, list(variants(p, "label"))) for p in action.get("parts", []))
         text = " ".join(label for _, labels in candidates for label in labels)
         text += " " + " ".join(term for field in ("keywords", "category", "outfit", "shot")
                                for term in variants(action, field))
-        if not all(w in text for w in words):
+        matches = all(w in text for w in words)
+        if not matches and not preferred:
             continue
 
         # An exact named gesture beats a tag. Ties keep the entire action.
         def score(candidate):
             labels = candidate[1]
+            boost = [100 - preferred.index(label) for label in labels if label in preferred]
+            if boost:
+                return max(boost)
+            if not matches:
+                return -1
             return max((20 * (query == label) + sum(3 for w in words if w in label)
                         for label in labels), default=0)
 
         best = max(candidates, key=score)
-        hits.append((score(best), action, best[0]))
+        rank = score(best)
+        if rank >= 0:
+            hits.append((rank, action, best[0]))
     hits.sort(key=lambda result: -result[0])
     return [selection(action, part, lang) for _, action, part in hits[:limit]]
 

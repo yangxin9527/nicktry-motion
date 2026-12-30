@@ -1,47 +1,44 @@
 ---
 name: nicktry-motion
-description: "从尼可动作库检索透明人物动画，按台词选择表情和手势，或把动作清单合成到视频。Use Nicktry Motion to find transparent reaction clips by dialogue, gesture or ID, time them to a video, or apply a selected list of actions."
+description: "尼可动作库（Nicktry Motion）。当用户说“用尼可动作库给视频加点动效”、想让小人跟着台词做表情或指定某秒鼓掌、挥手等动作时，检索并剪入透明动作。Find, time and overlay animated reactions from Nicktry Motion, or browse the library. For questions, answer without editing."
 ---
 
 # 尼可动作库 · Nicktry Motion
 
-Use the language of the request. Work from the directory containing this file or pass the full path to `search.py`. Search runs offline with Python 3.8+ and the standard library.
+Respond in the user's language. Run the helpers relative to this file's directory, passing absolute input and output paths. Work locally. Never upload the user's footage or generate a new character for a library edit.
 
-Project · [GitHub](https://github.com/yangxin9527/nicktry-motion) · [Download ZIP](https://github.com/yangxin9527/nicktry-motion/archive/refs/heads/main.zip)
+## 先看用户想做什么 · Intent
 
-## 使用范围 · Usage
+- **“用尼可动作库给这段视频加点动效。”** 这就是剪辑请求。已有一条明确的原片就直接完成一版，给用户可播放的文件。别要求对方自己报编号、时间码或位置。若没给视频，只问原片在哪。多条候选且无法区分时只问是哪条。
+- **“第 4 秒加个高兴的小人。”** 明确指定时间、动作、位置时按请求执行。这里从 00:04.000 入画。若时间在片尾之后，请指出冲突，别随意挪动。只指定台词时，先听原声或读自带字幕，找到这句话。
+- **“有多少个动作？”“我想先看看。”** 只回答或选材，不剪视频。库里有 442 个完整动作，另有 440 个可检索的选段。只问用法时给一句能直接试的例子。安装时按仓库根目录的 INSTALL.md 操作。
 
-人物动作由 AI 辅助生成，请按平台要求标识。个人和商业成片可免费使用。整库转售须另行授权，角色与品牌权益保留。回答授权问题时请查阅 [素材许可](ASSETS.md) 和 [MIT 代码许可](LICENSE.txt)。正常检索和剪辑时无需额外确认。
+## Pick the moment and the gesture
 
-Disclose AI-generated clips as required. Personal and commercial finished videos are free to make and distribute. Reselling the library requires separate permission. Character and brand rights remain reserved. For licensing questions consult [asset terms](ASSETS.md) and [MIT for code](LICENSE.txt). Ordinary search and editing require no extra confirmation.
-
-## 找动作 · Find a gesture
-
-- 收到动作清单时按原顺序查全部编号，保留重复项和 `@` 选段。只有台词时，先提炼出一两个动作词，再看姿态、服装和镜头是否合适。比如“刚看见账单就心疼”可以先查“闭眼心疼”。
-- For a list, keep every ID, repeat and `@NN` segment in order. For dialogue, turn the beat into a concrete pose or expression. Search in Chinese, English or both. Terms separated by spaces must all match. Try fewer terms if needed. Query IDs separately from keywords.
-- If the user wants to make their own character, point to `zh/motions/create/index.html` (中文) or `motions/create/index.html` (English) in the full project. A minimal skill installation omits the website.
+1. With footage and a broad request like “Use Nicktry Motion to add a few reactions”, **make the edit**. Listen for a punchline, greeting, change in tone or pause. Inspect frames for faces, hands, text and free space. Use a few distinct beats, not a continuous layer. For a short talking-head clip, one or two well-timed reactions are often enough. If audio analysis is unavailable, time to a visible cue and describe it accurately.
+2. Search one gesture at a time. Translate phrases into an expression or motion and compare matches. “高兴的小人” → “开心鼓掌”, “你好” → “挥手招呼”, “一看账单” → “闭眼心疼”. A smile can be better than clapping for a quiet moment. Avoid repeated clips unless requested. For exact IDs or a list, retain order, repeated IDs and any `@NN` suffix. Keep a short segment when the parent contains a second, unrelated action.
+3. Choose the side that stays clear throughout the action. Anchor waist-up characters at the bottom. If faces or captions move through that corner, change size or placement. Honor a requested corner when feasible. Use a more precise custom overlay when the four presets do not fit.
 
 ```sh
-python3 search.py 手机 微笑 --limit 3
-python3 search.py phone smile --lang en --json
-python3 search.py DB-LIFE06-4@03 DB-LIFE15-1@03 --json
-python3 search.py DB-LIFE06-4@03 --path
+python3 search.py 高兴的小人 --limit 3 --json
+python3 search.py wave --lang en --limit 3 --json
+python3 search.py JM-BONUS06-1@01 JM-BONUS10-1@01 --json
 ```
 
-A keyword can match a short segment. Query its base ID for the full action and all available parts. `--json` returns an array. Resolve `clip` relative to this file's directory. `--path` prints one absolute WebM path per ID. Segments share their parent file. Use the frame bounds from JSON to trim. Exit codes are 1 for no hits, 2 for invalid input and 3 for missing clips.
+Terms separated by spaces must all match. If there is no match, shorten the phrase. IDs are exact and cannot be mixed with keywords. JSON paths are relative to this directory. Search works offline with Python 3.8+ and the standard library. Without Python, read `motions/catalog.json` and resolve its clip paths from `motions/`.
 
-Without Python, read `motions/catalog.json` by `id` or `parts[].id`. Paths inside the catalog are relative to `motions/`. If a clip is unavailable, name its ID and request the missing asset. Preview MP4s have a background and are optional in the full project.
+## Composite and verify
 
-## 剪辑 · Edit to the beat
-
-1. 给方案时写明台词锚点、编号、入出帧和摆位。未提供视频或时间码时，使用台词定位。Match a pause, reveal or punchline. Avoid covering faces, captions and essential content.
-2. 源帧从零计，含起始帧，不含结束帧。Trim to `[start, end)` before changing frame rate. For `DB-LIFE06-4@03` use frames 47 through 119, or 73 frames at 24 fps. Place the trimmed clip where the reaction begins.
-3. When the user requests a render and provides footage, work locally, keep the original and audio, and write a new output file. Check the first and last frames, transparency and placement. Report any step that could not be completed.
-
-For a conventional SDR source, this example overlays the reaction at 3 seconds near the bottom right. Adapt timing, scale and position to the footage. FFmpeg needs `libvpx-vp9` **before the WebM input** to preserve transparency. If unavailable, return an edit plan and explain the limitation.
+For standard SDR footage with even dimensions, known duration and MP4-compatible audio, use Python and FFmpeg with ffprobe, libvpx-vp9 and libx264. Pick actual times and IDs from the user's video. Each cue is `seconds,ID,corner[,height]`, where height is the fraction of the frame (default 0.32) and the corner is br, bl, tr or tl. Examples are independent of the user's footage.
 
 ```sh
-ffmpeg -n -i input.mp4 -c:v libvpx-vp9 -i motions/clips/DB-LIFE06-4.webm \
-  -filter_complex "[1:v]trim=start_frame=47:end_frame=120,setpts=PTS-STARTPTS+3/TB,scale=-2:240,format=yuva420p[actor];[0:v][actor]overlay=x=W-w-32:y=H-h-32:eof_action=pass:repeatlast=0[out]" \
-  -map "[out]" -map "0:a?" -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -movflags +faststart nick-demo.mp4
+python3 overlay.py input.mp4 preview.mp4 --cue '4,JM-BONUS06-1@01,br,0.38'
 ```
+
+Repeat `--cue` for additional moments. Never overwrite the source or an existing result. The helper preserves audio without re-encoding. For a custom editor, trim the source first to zero-based frames `[start, end)` at its own fps. Decode transparent WebM with `-c:v libvpx-vp9` before that input. Disable last-frame hold. MP4 thumbnails are opaque. For unsupported media, use an available local editor that preserves timing, color and sound or report the concrete blocker.
+
+Before delivery, inspect the shot just before entry, at the peak and after exit. Check alpha, timing, readability, audio and duration. Correct overlap or a stuck frame before delivering. Return the new preview and a short description of the edit. Only give commands or asset IDs when useful.
+
+## 许可 · Terms
+
+个人视频和商业成片均可免费使用。整库转售需要另行授权。平台要求的 AI 生成标识须保留。See [asset terms](ASSETS.md) and the [MIT code license](LICENSE.txt).

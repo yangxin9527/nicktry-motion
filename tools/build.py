@@ -266,12 +266,11 @@ for cn in (True,False):
         save(slug(p,cn)+'index.html',page_html(p,cn))
 links='\n'.join('  <url><loc>'+url(p,cn)+'</loc></url>' for p in pages for cn in [False,True])
 save('motions/sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+links+'\n</urlset>\n')
-for lang,name in [('zh','README.md'),('en','README.en.md')]:
-    source=ROOT/'tools'/(name+'.in')
-    if source.exists():
-        cn=lang=='zh'
-        nav=('[在线选动作]('+url('library',True)+') · [制作角色]('+url('create',True)+') · [首页]('+url('home',True)+') · ' if cn else '[Pick a motion]('+url('library',False)+') · [Create]('+url('create',False)+') · [Home]('+url('home',False)+') · ')
-        nav+=('[动作索引]('+url('directory',cn)+') · ' if cn else '[Motion index]('+url('directory',cn)+') · ')
-        nav+=('[使用许可]('+url('terms',cn)+') · ' if cn else '[Terms]('+url('terms',cn)+') · ')
-        save(name,source.read_text(encoding='utf8').replace('{{online}}',nav if site['routesLive'] else ''))
-print('Built 10 public pages, 17 topic indexes, 442 clips and 440 segments.')
+# Keep the original zh/en template paths. The GitHub landing page is English.
+from gallery import build_gallery
+build_gallery(ROOT)
+en_text=(ROOT/'tools/README.en.md.in').read_text(encoding='utf-8')
+save('README.md',en_text)
+save('README.en.md',en_text)
+save('README.zh-CN.md',(ROOT/'tools/README.md.in').read_text(encoding='utf-8'))
+print('Built 10 public pages, 17 topic indexes, bilingual galleries and READMEs.')

@@ -1,0 +1,7 @@
+interface:
+  display_name: "尼可动作库 · Nicktry Motion"
+  short_description: "按台词、情绪或时间给视频加上尼可动作库里的透明小人动效"
+  default_prompt: "用 $nicktry-motion 给这段视频加点动效。"
+
+policy:
+  allow_implicit_invocation: true
