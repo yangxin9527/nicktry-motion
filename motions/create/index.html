@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Make your own animated character · Nicktry Motion</title><meta name="description" content="Turn a character reference into a green-screen clip and then a transparent WebM. Try the sample, motion prompt and FFmpeg command.">
+    <link rel="canonical" href="https://nicktry.com/motions/create/">
+    <link rel="alternate" hreflang="zh-CN" href="https://nicktry.com/zh/motions/create/">
+    <link rel="alternate" hreflang="en" href="https://nicktry.com/motions/create/">
+    <link rel="alternate" hreflang="x-default" href="https://nicktry.com/motions/create/">
+    <link rel="alternate" type="application/json" href="../manifest.json" title="Nicktry Motion AI manifest">
+    <meta property="og:title" content="Make your own animated character · Nicktry Motion"><meta property="og:description" content="Turn a character reference into a green-screen clip and then a transparent WebM. Try the sample, motion prompt and FFmpeg command.">
+    <meta property="og:url" content="https://nicktry.com/motions/create/"><meta property="og:image" content="https://nicktry.com/motions/demo/create.jpg"><meta property="og:type" content="website">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","inLanguage":"en","url":"https://nicktry.com/motions/create/","name":"Make your own animated character · Nicktry Motion","description":"Turn a character reference into a green-screen clip and then a transparent WebM. Try the sample, motion prompt and FFmpeg command.","creator":{"@type":"Person","name":"Nick Try","url":"https://nicktry.com/"}}</script>
+    <link rel="icon" href="../icon.svg"><link rel="stylesheet" href="../style.css">
+    <script defer src="../icons.js"></script><script defer src="../catalog.js"></script><script defer src="../app.js"></script>
+    </head><body data-page="create" data-assets="../"><header><div class="wrap bar"><a data-route href="../index.html" class="brand"><img width="35" height="35" src="../icon.svg" alt="">Nicktry Motion</a>
+    <nav><a data-route href="../index.html">Home</a><a data-route href="../library/index.html" id="browse">Library</a><a data-route href="index.html" aria-current="page">Create</a><a data-route class="learn" href="../index.html#install">Install skill</a></nav>
+    <div class="right"><a class="inline gh" href="https://github.com/yangxin9527/nicktry-motion">GitHub <i data-icon="ArrowUpRight"></i></a><a id="language" data-route lang="zh-CN" href="../../zh/motions/create/index.html">中文</a><button id="tray"><i data-icon="ClipboardList"></i>List<span id="n">0</span></button></div></div></header><main class="wrap editorial"><div class="eyebrow"><i data-icon="WandSparkles"></i>Character tutorial</div>
+          <h1>Bring your character to life</h1>
+          <p>Start with a character image you have permission to use. You can also jump to step two and try our sample.</p>
+          <div class="demo-trio"><video id="recipe" playsinline muted controls loop preload="metadata" poster="../demo/create.jpg" src="../demo/create.mp4" aria-label="Three stages of the framing gesture"></video>
+          <div><b>Green screen</b><b>Alpha preview</b><b>Final look</b></div></div>
+          <p class="minor">The demo adds green behind “Frame the shot” and keys it out again. The checkerboard shows transparency.</p>
+          <section><h2>01　Animate a single gesture</h2>
+          <p>Give an image-to-video tool your character and this prompt. Check the face, hands and sleeves. If the outfit is green, choose a different background and change the key color in step two.</p>
+          <div class="snippet"><code id="make">Animate my reference character for five silent seconds. In a waist-up front view, raise both hands to frame a shot, wink, then return to the start. Keep the camera still. Use flat, evenly lit pure green, no shadows, text or other people. Keep both hands in frame and preserve the face and outfit.</code><button data-copy="make" aria-label="Copy prompt"><i data-icon="Copy"></i>Copy prompt</button></div></section>
+          <section><h2>02　Remove the green background</h2>
+          <p>Name your video green.mp4 or download the sample. Run the command in the same folder with an FFmpeg build that includes libvpx-vp9.</p>
+          <div class="resource"><a class="inline" href="../demo/green.mp4" download="green.mp4"><i data-icon="Download"></i>Download sample</a>
+          <a class="inline" href="../clips/DB-IP04-1.webm" download><i data-icon="Download"></i>Compare original WebM</a></div>
+          <div class="snippet"><code id="keying">ffmpeg -n -i green.mp4 -vf &quot;format=yuv444p,chromakey=0x00FF00:0.115:0.12,format=rgba,despill=green,format=yuva420p&quot; -an -c:v libvpx-vp9 -auto-alt-ref 0 -b:v 0 -crf 19 -pix_fmt yuva420p keyed.webm</code><button data-copy="keying" aria-label="Copy command"><i data-icon="Copy"></i>Copy command</button></div>
+          <p class="minor">The output is keyed.webm. For green edges or missing fingers, sample the actual green and adjust similarity (0.115) and blend (0.12). These settings fit the sample.</p></section>
+          <section><h2>03　Use it in your video</h2><p>Give the transparent WebM, source footage and prompt to a video-capable AI editor. Replace the quoted line with your own.</p>
+          <div class="snippet"><code id="use">Use keyed.webm as a transparent overlay when I say “ready to roll”. Place the gesture at bottom right, clear of captions, and preserve audio. In FFmpeg put -c:v libvpx-vp9 before the WebM input -i. Save a separate preview.</code><button data-copy="use" aria-label="Copy edit prompt"><i data-icon="Copy"></i>Copy edit prompt</button></div></section>
+          <div class="resource"><a class="inline" data-route href="../library/index.html">Browse ready-made motions <i data-icon="ArrowRight"></i></a><a class="inline gh" href="https://github.com/yangxin9527/nicktry-motion">GitHub <i data-icon="ArrowUpRight"></i></a></div></main><footer><div class="wrap"><strong>Nicktry Motion</strong><span>nicktry-motion</span><a class="inline" data-route href="../terms/index.html">Licenses</a>
+    <a class="inline" data-route href="../directory/index.html">Index</a><a class="inline gh" href="https://github.com/yangxin9527/nicktry-motion">GitHub <i data-icon="ArrowUpRight"></i></a><a class="inline" href="https://nicktry.com/">Nicktry.com <i data-icon="ArrowUpRight"></i></a></div><p class="wrap disclosure">AI-generated with Doubao and Jimeng, then curated and keyed. Disclose AI-generated content as required when publishing.</p></footer></body></html>

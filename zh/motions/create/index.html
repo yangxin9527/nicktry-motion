@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-CN"><head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>从绿幕制作自己的数字角色 · 尼可动作库</title><meta name="description" content="从角色图到绿幕视频，再到透明 WebM。下载练习素材，复制动作提示词和 FFmpeg 抠像命令。">
+    <link rel="canonical" href="https://nicktry.com/zh/motions/create/">
+    <link rel="alternate" hreflang="zh-CN" href="https://nicktry.com/zh/motions/create/">
+    <link rel="alternate" hreflang="en" href="https://nicktry.com/motions/create/">
+    <link rel="alternate" hreflang="x-default" href="https://nicktry.com/motions/create/">
+    <link rel="alternate" type="application/json" href="../../../motions/manifest.json" title="Nicktry Motion AI manifest">
+    <meta property="og:title" content="从绿幕制作自己的数字角色 · 尼可动作库"><meta property="og:description" content="从角色图到绿幕视频，再到透明 WebM。下载练习素材，复制动作提示词和 FFmpeg 抠像命令。">
+    <meta property="og:url" content="https://nicktry.com/zh/motions/create/"><meta property="og:image" content="https://nicktry.com/motions/demo/create.jpg"><meta property="og:type" content="website">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","inLanguage":"zh-CN","url":"https://nicktry.com/zh/motions/create/","name":"从绿幕制作自己的数字角色 · 尼可动作库","description":"从角色图到绿幕视频，再到透明 WebM。下载练习素材，复制动作提示词和 FFmpeg 抠像命令。","creator":{"@type":"Person","name":"Nick Try","url":"https://nicktry.com/"}}</script>
+    <link rel="icon" href="../../../motions/icon.svg"><link rel="stylesheet" href="../../../motions/style.css">
+    <script defer src="../../../motions/icons.js"></script><script defer src="../../../motions/catalog.js"></script><script defer src="../../../motions/app.js"></script>
+    </head><body data-page="create" data-assets="../../../motions/"><header><div class="wrap bar"><a data-route href="../index.html" class="brand"><img width="35" height="35" src="../../../motions/icon.svg" alt="">尼可动作库</a>
+    <nav><a data-route href="../index.html">首页</a><a data-route href="../library/index.html" id="browse">动作库</a><a data-route href="index.html" aria-current="page">制作角色</a><a data-route class="learn" href="../index.html#install">安装 Skill</a></nav>
+    <div class="right"><a class="inline gh" href="https://github.com/yangxin9527/nicktry-motion">GitHub <i data-icon="ArrowUpRight"></i></a><a id="language" data-route lang="en" href="../../../motions/create/index.html">EN</a><button id="tray"><i data-icon="ClipboardList"></i>清单<span id="n">0</span></button></div></div></header><main class="wrap editorial"><div class="eyebrow"><i data-icon="WandSparkles"></i>角色制作教程</div>
+          <h1>让你的角色动起来</h1>
+          <p>用一张有权使用的角色图，做一个能叠进视频的透明动作。没有原图也可以从第二步开始练习。</p>
+          <div class="demo-trio"><video id="recipe" playsinline muted controls loop preload="metadata" poster="../../../motions/demo/create.jpg" src="../../../motions/demo/create.mp4" aria-label="同一取框动作的三个处理阶段"></video>
+          <div><b>绿幕原片</b><b>抠像预览</b><b>成片效果</b></div></div>
+          <p class="minor">示范用「导演取框」回填纯绿后再抠像。中间的棋盘格只用于显示透明区域。</p>
+          <section><h2>01　让角色做一个动作</h2>
+          <p>把参考图和下面的提示词交给支持图生视频的工具。先试 5 秒，检查脸、手和袖口。角色穿绿色衣服时，换用与衣服反差大的背景，并相应调整下一步的抠像颜色。</p>
+          <div class="snippet"><code id="make">用我提供的角色参考图做一段 5 秒无声动画。人物半身正面，双手抬起比出取景框，眨眼，放下手回到起始姿势。固定机位，纯绿色背景，光线均匀，无阴影、文字和其他人物。保持脸型和衣服一致，双手全程在画面内。</code><button data-copy="make" aria-label="复制提示词"><i data-icon="Copy"></i>复制提示词</button></div></section>
+          <section><h2>02　把绿幕变透明</h2>
+          <p>将绿幕原片命名为 green.mp4，或先下载练习视频。在同一目录里运行下方命令，需要支持 libvpx-vp9 的 FFmpeg。</p>
+          <div class="resource"><a class="inline" href="../../../motions/demo/green.mp4" download="green.mp4"><i data-icon="Download"></i>下载练习绿幕</a>
+          <a class="inline" href="../../../motions/clips/DB-IP04-1.webm" download><i data-icon="Download"></i>对照透明原件</a></div>
+          <div class="snippet"><code id="keying">ffmpeg -n -i green.mp4 -vf &quot;format=yuv444p,chromakey=0x00FF00:0.115:0.12,format=rgba,despill=green,format=yuva420p&quot; -an -c:v libvpx-vp9 -auto-alt-ref 0 -b:v 0 -crf 19 -pix_fmt yuva420p keyed.webm</code><button data-copy="keying" aria-label="复制命令"><i data-icon="Copy"></i>复制命令</button></div>
+          <p class="minor">输出 keyed.webm。如果出现绿边或手指缺损，先根据原片取色，再微调 0.115 的相似度和 0.12 的混合度。这组数值只针对示例。</p></section>
+          <section><h2>03　放进自己的视频</h2><p>把透明文件、口播原片和这段话交给能读取文件并剪辑视频的 AI。换掉引号里的台词，就能对齐你自己的镜头。</p>
+          <div class="snippet"><code id="use">用 keyed.webm 作为透明叠加层。在我说到“准备开拍”时让角色从画面右下角做出取框动作，避开字幕，保留原声。FFmpeg 读取时在这个输入的 -i 前指定 -c:v libvpx-vp9。另存预览，不覆盖原片。</code><button data-copy="use" aria-label="复制剪辑提示词"><i data-icon="Copy"></i>复制剪辑提示词</button></div></section>
+          <div class="resource"><a class="inline" data-route href="../library/index.html">也可以直接选现成动作 <i data-icon="ArrowRight"></i></a><a class="inline gh" href="https://github.com/yangxin9527/nicktry-motion">GitHub <i data-icon="ArrowUpRight"></i></a></div></main><footer><div class="wrap"><strong>尼可动作库</strong><span>nicktry-motion</span><a class="inline" data-route href="../terms/index.html">使用许可</a>
+    <a class="inline" data-route href="../directory/index.html">动作索引</a><a class="inline gh" href="https://github.com/yangxin9527/nicktry-motion">GitHub <i data-icon="ArrowUpRight"></i></a><a class="inline" href="https://nicktry.com/zh/">Nicktry.com <i data-icon="ArrowUpRight"></i></a></div><p class="wrap disclosure">人物动作由豆包和即梦 AI 辅助生成，经筛选与抠像处理。发布视频时，请按平台要求标明 AI 生成内容。</p></footer></body></html>

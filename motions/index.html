@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nicktry Motion · 442 transparent video reactions for AI editing</title><meta name="description" content="Search nicktry-motion for 442 transparent reactions. Pick gestures, copy a prompt for your AI video editor or build a character from green-screen footage.">
+    <link rel="canonical" href="https://nicktry.com/motions/">
+    <link rel="alternate" hreflang="zh-CN" href="https://nicktry.com/zh/motions/">
+    <link rel="alternate" hreflang="en" href="https://nicktry.com/motions/">
+    <link rel="alternate" hreflang="x-default" href="https://nicktry.com/motions/">
+    <link rel="alternate" type="application/json" href="./manifest.json" title="Nicktry Motion AI manifest">
+    <meta property="og:title" content="Nicktry Motion · 442 transparent video reactions for AI editing"><meta property="og:description" content="Search nicktry-motion for 442 transparent reactions. Pick gestures, copy a prompt for your AI video editor or build a character from green-screen footage.">
+    <meta property="og:url" content="https://nicktry.com/motions/"><meta property="og:image" content="https://nicktry.com/motions/demo/story-en.jpg"><meta property="og:type" content="website">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","inLanguage":"en","url":"https://nicktry.com/motions/","name":"Nicktry Motion · 442 transparent video reactions for AI editing","description":"Search nicktry-motion for 442 transparent reactions. Pick gestures, copy a prompt for your AI video editor or build a character from green-screen footage.","creator":{"@type":"Person","name":"Nick Try","url":"https://nicktry.com/"},"mainEntity":{"@type":"SoftwareApplication","name":"Nicktry Motion","alternateName":"尼可动作库","applicationCategory":"MultimediaApplication","operatingSystem":"Web","url":"https://nicktry.com/motions/","sameAs":"https://github.com/yangxin9527/nicktry-motion"}}</script>
+    <link rel="icon" href="./icon.svg"><link rel="stylesheet" href="./style.css">
+    <script defer src="./icons.js"></script><script defer src="./catalog.js"></script><script defer src="./app.js"></script>
+    </head><body data-page="home" data-assets="./"><header><div class="wrap bar"><a data-route href="index.html" class="brand"><img width="35" height="35" src="./icon.svg" alt="">Nicktry Motion</a>
+    <nav><a data-route href="index.html" aria-current="page">Home</a><a data-route href="library/index.html" id="browse">Library</a><a data-route href="create/index.html">Create</a><a data-route class="learn" href="index.html#install">Install skill</a></nav>
+    <div class="right"><a class="inline gh" href="https://github.com/yangxin9527/nicktry-motion">GitHub <i data-icon="ArrowUpRight"></i></a><a id="language" data-route lang="zh-CN" href="../zh/motions/index.html">中文</a><button id="tray"><i data-icon="ClipboardList"></i>List<span id="n">0</span></button></div></div></header><main class="wrap">
+        <section class="hero">
+          <div class="intro">
+            <div class="eyebrow"><i data-icon="Clapperboard"></i>442 transparent motions <span>·</span> 440 segments</div>
+            <h1>Say it with<br><em>a little motion.</em></h1>
+            <p>Pick a reaction and copy a prompt for your AI editor. Or bring your own character to life.</p>
+            <div class="calls"><a data-route class="primary" href="library/index.html">Pick a motion<i data-icon="ArrowRight"></i></a>
+            <a data-route class="secondary" href="create/index.html"><i data-icon="WandSparkles"></i>Make a character</a></div>
+            <div class="quickline"><button id="quick" class="text-action"><i data-icon="Copy"></i>Copy demo prompt</button><a href="#install">Install skill <i data-icon="ArrowDown"></i></a></div>
+          </div>
+          <figure class="reel">
+            <div class="film"><video id="story" muted playsinline loop preload="metadata" poster="./demo/story-en.jpg" src="./demo/story-en.mp4" aria-label="One perfect take, until the actor notices the camera was off. Take 38!"></video><button id="toggle" aria-label="Play"><i data-icon="Play"></i></button><div class="clock">00:07.5</div></div>
+            <figcaption id="chapters"><button data-seek="0"><b>01</b>Frame it</button><button data-seek="2.5"><b>02</b>Oh no!</button><button data-seek="5"><b>03</b>Jump up</button></figcaption>
+          </figure>
+        </section>
+        <section id="featured"><div class="section-head"><h2>Signature moves</h2>
+          <a class="inline" data-route href="library/index.html">See all 442<i data-icon="ArrowRight"></i></a></div>
+          <div class="grid picks" id="cards"></div>
+        </section>
+        <section class="guide" id="guide">
+           <h2>Start with a line of dialogue</h2>
+           <ol><li><b>01</b><h3>Find a reaction</h3><p>For “until I saw the bill”, search for “wince with eyes closed” and play the last three seconds.</p></li>
+           <li><b>02</b><h3>Build a list</h3><p>Tap plus, open your list and reorder the clips. Copy all IDs and frame ranges in one prompt.</p></li>
+           <li><b>03</b><h3>Hand off to AI</h3><p>Give your editor the source video, the prompt and access to the clips. Install the skill for natural language search.</p></li></ol>
+           <a class="inline" data-route href="library/index.html?q=wince%20with%20eyes%20closed">Find the wince <i data-icon="ArrowRight"></i></a></section>
+        <p class="license-note">Free for personal videos, ads and client work. Reselling the library requires separate permission. <a class="inline" data-route href="terms/index.html">Licenses</a></p>
+        <section class="tutorial" id="install">
+          <div class="section-head"><h2>Let your AI editor pick the clips</h2><a class="inline gh" href="https://github.com/yangxin9527/nicktry-motion">GitHub <i data-icon="ArrowUpRight"></i></a></div>
+          <p>Send this to Codex or Claude Code with local command access.</p>
+          <div class="snippet"><code id="ask">Download this repository into a new directory and inspect the installer.
+https://github.com/yangxin9527/nicktry-motion
+In the repository folder, run python3 install.py --target codex for Codex or python3 install.py --target claude for Claude Code. Install only for the current editor. Leave existing files intact. Look up “wince with eyes closed” and return its ID and frame range.</code><button data-copy="ask" aria-label="Copy for AI"><i data-icon="Copy"></i>Copy for AI</button></div>
+          <div class="resource"><a class="inline" href="https://github.com/yangxin9527/nicktry-motion/archive/refs/heads/main.zip"><i data-icon="Download"></i>Download ZIP</a><a class="inline" href="https://github.com/yangxin9527/nicktry-motion/blob/main/SKILL.md">Read SKILL.md</a></div>
+          <h3 class="manual-title">Install from a terminal</h3>
+          <p>Extract the project ZIP. In the folder containing install.py, run one command for your editor. Requires Python 3.8 or newer.</p>
+          <div class="commands"><div><h3>Codex</h3><div class="snippet"><code id="codex">python3 install.py --target codex</code><button data-copy="codex" aria-label="Copy"><i data-icon="Copy"></i>Copy</button></div></div>
+          <div><h3>Claude Code</h3><div class="snippet"><code id="claude">python3 install.py --target claude</code><button data-copy="claude" aria-label="Copy"><i data-icon="Copy"></i>Copy</button></div></div></div>
+          <p class="minor">Installs about 146 MiB of transparent clips for the current user. Stops if the skill already exists. Start a new session in a video-capable editor, share a clip and try this prompt.</p>
+          <div class="snippet"><code id="skillprompt">Use nicktry-motion to find “wince with eyes closed”. When I say “until I saw the bill”, put it at bottom right. Keep captions clear and audio intact. Save a new preview.</code><button data-copy="skillprompt" aria-label="Copy"><i data-icon="Copy"></i>Copy</button></div>
+        </section>
+        <section class="tutorial"><div class="section-head"><h2>Put your character in the scene</h2><a class="inline" data-route href="create/index.html">See how <i data-icon="ArrowRight"></i></a></div>
+        <div class="demo-trio"><video id="recipe" playsinline muted controls loop preload="metadata" poster="./demo/create.jpg" src="./demo/create.mp4" aria-label="Three stages of the framing gesture"></video>
+          <div><b>Green screen</b><b>Alpha preview</b><b>Final look</b></div></div></section>
+        <section class="discovery"><div><h2>Saw the video?</h2><p>Search GitHub for this exact name.</p></div><div class="snippet"><code id="searchword">nicktry-motion</code><button data-copy="searchword" aria-label="Copy name"><i data-icon="Copy"></i>Copy name</button></div><a class="inline gh" href="https://github.com/yangxin9527/nicktry-motion">GitHub <i data-icon="ArrowUpRight"></i></a></section>
+        </main><footer><div class="wrap"><strong>Nicktry Motion</strong><span>nicktry-motion</span><a class="inline" data-route href="terms/index.html">Licenses</a>
+    <a class="inline" data-route href="directory/index.html">Index</a><a class="inline gh" href="https://github.com/yangxin9527/nicktry-motion">GitHub <i data-icon="ArrowUpRight"></i></a><a class="inline" href="https://nicktry.com/">Nicktry.com <i data-icon="ArrowUpRight"></i></a></div><p class="wrap disclosure">AI-generated with Doubao and Jimeng, then curated and keyed. Disclose AI-generated content as required when publishing.</p></footer></body></html>

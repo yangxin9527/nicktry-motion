@@ -1,0 +1,19 @@
+{
+  "site": "https://nicktry.com",
+  "repository": "https://github.com/yangxin9527/nicktry-motion",
+  "routesLive": false,
+  "slug": "nicktry-motion",
+  "description": "尼可动作库 · Nicktry Motion — 442 transparent reaction clips for video editing. Search gestures in English or Chinese, copy AI editing prompts, or make your own animated character.",
+  "topics": [
+    "nicktry-motion",
+    "video-editing",
+    "ai-video",
+    "agent-skills",
+    "ffmpeg",
+    "motion-graphics",
+    "transparent-video",
+    "vp9",
+    "animation",
+    "short-form-video"
+  ]
+}

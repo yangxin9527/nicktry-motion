@@ -1,0 +1,14 @@
+# Local editor, environment and build artifacts
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.zip
+*.mov
+node_modules/
+*.log
+.wrangler/
+.vscode/
+.idea/
