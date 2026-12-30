@@ -28,6 +28,18 @@ Use Nicktry Motion to add a few reactions to this video.
 
 [Browse all 442 motions](gallery/index.md)
 
+## Make your own character
+
+Attach a photo of yourself and ask.
+
+```text
+Use Nicktry Motion to turn me into a little animated character clapping happily.
+```
+
+Your AI will ask which tools to use for the image and video. Pick one platform or a different model for each step. If it can access both, it will return a transparent animation. If you need to generate the video yourself, send it back for background removal.
+
+Already installed an older version? Ask your AI to [update Nicktry Motion from this repository](INSTALL.md).
+
 ## License
 
 Free for personal and commercial videos. Reselling the library requires separate permission.

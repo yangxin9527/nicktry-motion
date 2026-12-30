@@ -1,13 +1,15 @@
 ---
 name: nicktry-motion
-description: "尼可动作库（Nicktry Motion）。当用户说“用尼可动作库给视频加点动效”、想让小人跟着台词做表情或指定某秒鼓掌、挥手等动作时，检索并剪入透明动作。Find, time and overlay animated reactions from Nicktry Motion, or browse the library. For questions, answer without editing."
+description: "尼可动作库（Nicktry Motion）。用现成的透明小人给视频加动效，或按用户提供的照片、角色图和动作描述制作自己的透明 IP 动画，如“用尼可动作库帮我做一个我自己在开心鼓掌的动效”。Add reactions to videos or turn a supplied photo into a custom animated character using the user's chosen tools. Answer questions without editing."
 ---
 
 # 尼可动作库 · Nicktry Motion
 
-Respond in the user's language. Run the helpers relative to this file's directory, passing absolute input and output paths. Work locally. Never upload the user's footage or generate a new character for a library edit.
+Respond in the user's language. Run helpers relative to this directory with absolute paths. Library edits stay local. Only the custom character workflow can involve an authorized generation service.
 
 ## 先看用户想做什么 · Intent
+
+- **“用尼可动作库帮我做一个我自己在开心鼓掌的动效。”** 制作专属角色时，读 [从照片制作自己的动效](references/create.md) 并按已有素材接着做。已有照片和动作，只问还没选的图片、视频模型或平台和必要的授权。选择明确就直接做。只想制作角色图就停在图。已给绿幕片直接在本地抠像。Never substitute a catalog actor for the person in the photo. Skip library search for custom work.
 
 - **“用尼可动作库给这段视频加点动效。”** 这就是剪辑请求。已有一条明确的原片就直接完成一版，给用户可播放的文件。别要求对方自己报编号、时间码或位置。若没给视频，只问原片在哪。多条候选且无法区分时只问是哪条。
 - **“第 4 秒加个高兴的小人。”** 明确指定时间、动作、位置时按请求执行。这里从 00:04.000 入画。若时间在片尾之后，请指出冲突，别随意挪动。只指定台词时，先听原声或读自带字幕，找到这句话。
