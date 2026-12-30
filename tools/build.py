@@ -1,7 +1,7 @@
 """Render the bilingual site and AI index with Python 3.8+. No network calls."""
 from pathlib import Path
 from html import escape as esc
-import json, os, re, sys
+import base64, json, os, re, sys
 from collections import defaultdict
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -59,6 +59,34 @@ save('motions/manifest.json',dump(lookup))
 def slug(page,cn):
     return ('zh/' if cn else '')+'motions/'+('' if page=='home' else page+'/')
 def url(page,cn):return origin+'/'+slug(page,cn)
+def embed(filename, mime):
+    raw=(ROOT/'motions'/filename).read_bytes()
+    return 'data:'+mime+';base64,'+base64.b64encode(raw).decode('ascii')
+
+# A cold visitor should see the controls before any secondary network request.
+css=(ROOT/'motions/style.css').read_text(encoding='utf-8')
+icons=(ROOT/'motions/icons.js').read_text(encoding='utf-8')
+application=(ROOT/'motions/app.js').read_text(encoding='utf-8')
+logo=embed('icon.svg','image/svg+xml')
+assert '</script' not in (application+icons).lower() and '</style' not in css.lower()
+
+def embedded_catalog(page,cn):
+    if page=='library':
+        # Search needs both sets of keywords. Keep the public JSON endpoints intact.
+        return 'window.NICK_MOTIONS='+dump(data)+';'
+    # Every page can open the list, including entries selected on another page.
+    # Keep all IDs, labels and timing, skipping search-only metadata.
+    rows=[]
+    def label(item,key):
+        return item[key if cn else key+'En']
+    for a in data:
+        assert all(a[k]==v for k,v in [('clip','clips/'+a['id']+'.webm'),
+                                      ('poster','posters/'+a['id']+'.webp'),
+                                      ('video','previews/'+a['id']+'.mp4')])
+        parts=[[p['id'].split('@')[1],label(p,'label'),p['start'],p['end']] for p in a['parts']]
+        rows.append([a['id'],label(a,'title'),label(a,'outfit'),label(a,'shot'),a['frames'],a['fps'],parts])
+    return 'window.NICK_COMPACT='+dump(rows)+';'
+
 def page_html(page,cn):
     def t(c,e):return c if cn else e
     loc=slug(page,cn)
@@ -68,6 +96,7 @@ def page_html(page,cn):
     brand=t('尼可动作库','Nicktry Motion')
     lang=t('zh-CN','en')
     demo='story'+t('','-en')
+    hero_poster=embed('demo/'+demo+'-lite.webp','image/webp') if page=='home' else ''
     title,desc={
     'terms':(t('素材使用许可与代码许可 · 尼可动作库','Asset and software licenses · Nicktry Motion'),t('个人视频、广告和客户成片可免费使用尼可动作。整库转售须另行授权。代码采用 MIT 许可。','Use motions for free in personal videos, ads and client work. Resale of the library requires separate permission. Code uses the MIT license.')),
     'home':(t('尼可动作库 Nicktry Motion · 442 个 AI 视频剪辑动效','Nicktry Motion · 442 transparent video reactions for AI editing'),t('搜 nicktry-motion，选口播表情与手势，一次复制 AI 剪辑提示词。可安装 Skill 离线检索，也可以用绿幕教程制作自己的数字角色。','Search nicktry-motion for 442 transparent reactions. Pick gestures, copy a prompt for your AI video editor or build a character from green-screen footage.')),
@@ -101,11 +130,11 @@ def page_html(page,cn):
           {cpy('skillprompt',t('用 nicktry-motion 找「闭眼心疼」。说到“直到我看到账单”时把它放在右下角，避开字幕，保留原声，另存一版预览。','Use nicktry-motion to find “wince with eyes closed”. When I say “until I saw the bill”, put it at bottom right. Keep captions clear and audio intact. Save a new preview.'))}
         </section>"""
     def recipe():
-        return f"""<div class="demo-trio"><video id="recipe" playsinline muted controls loop preload="metadata" poster="{root}demo/create.jpg" src="{root}demo/create.mp4" aria-label="{t('同一取框动作的三个处理阶段','Three stages of the framing gesture')}"></video>
+        return f"""<div class="demo-trio"><video id="recipe" playsinline muted controls loop preload="none" data-poster="{root}demo/create-lite.webp" data-src="{root}demo/create-lite.mp4" aria-label="{t('同一取框动作的三个处理阶段','Three stages of the framing gesture')}"></video>
           <div><b>{t('绿幕原片','Green screen')}</b><b>{t('抠像预览','Alpha preview')}</b><b>{t('成片效果','Final look')}</b></div></div>"""
     other=t('EN','中文')
     opts=f'<a id="language" data-route lang="{t("en","zh-CN")}" href="{link(page,not cn)}">{other}</a>'
-    header=f"""<header><div class="wrap bar"><a data-route href="{link('home')}" class="brand"><img width="35" height="35" src="{root}icon.svg" alt="">{brand}</a>
+    header=f"""<header><div class="wrap bar"><a data-route href="{link('home')}" class="brand"><img width="35" height="35" src="{logo}" alt="">{brand}</a>
     <nav>{nav('home',t('首页','Home'))}{nav('library',t('动作库','Library'))}{nav('create',t('制作角色','Create'))}<a data-route class="learn" href="{link('home')}#install">{t('安装 Skill','Install skill')}</a></nav>
     <div class="right">{ghlink()}{opts}<button id="tray"><i data-icon="ClipboardList"></i>{t('清单','List')}<span id="n">0</span></button></div></div></header>"""
     terms_link=f'<a class="inline" data-route href="{link("terms")}">{t("使用许可","Licenses")}</a>'
@@ -130,7 +159,7 @@ def page_html(page,cn):
             <div class="quickline"><button id="quick" class="text-action"><i data-icon="Copy"></i>{t('复制样片提示词','Copy demo prompt')}</button><a href="#install">{t('安装 Skill','Install skill')} <i data-icon="ArrowDown"></i></a></div>
           </div>
           <figure class="reel">
-            <div class="film"><video id="story" muted playsinline loop preload="metadata" poster="{root}demo/{demo}.jpg" src="{root}demo/{demo}.mp4" aria-label="{t('取框时以为一遍过，发现没按录制，举拳开始第 38 遍。','One perfect take, until the actor notices the camera was off. Take 38!')}"></video><button id="toggle" aria-label="{t('播放','Play')}"><i data-icon="Play"></i></button><div class="clock">00:07.5</div></div>
+            <div class="film"><video id="story" muted playsinline loop preload="none" poster="{hero_poster}" data-src="{root}demo/{demo}-lite.mp4" aria-label="{t('取框时以为一遍过，发现没按录制，举拳开始第 38 遍。','One perfect take, until the actor notices the camera was off. Take 38!')}"></video><button id="toggle" aria-label="{t('播放','Play')}"><i data-icon="Play"></i></button><div class="clock">00:07.5</div></div>
             <figcaption id="chapters">{''.join(f'<button data-seek="{i*2.5:g}"><b>0{i+1}</b>{s}</button>' for i,s in enumerate(t(['导演取框','惊讶抱头','举拳跳起'],['Frame it','Oh no!','Jump up'])))}</figcaption>
           </figure>
         </section>
@@ -225,9 +254,12 @@ def page_html(page,cn):
     <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
     {head}
-    <link rel="icon" href="{root}icon.svg"><link rel="stylesheet" href="{root}style.css">
-    <script defer src="{root}icons.js"></script><script defer src="{root}catalog.js"></script><script defer src="{root}app.js"></script>
-    </head><body data-page="{page}" data-assets="{root}">{header}{body}{footer}</body></html>"""
+    <link rel="icon" href="{logo}"><style>{css}</style>
+    </head><body data-page="{page}" data-assets="{root}">{header}{body}{footer}
+    <script>{icons}
+    {embedded_catalog(page,cn)}
+    {application}
+    </script></body></html>"""
 pages=['home','library','create','directory','terms']
 for cn in (True,False):
     for p in pages:

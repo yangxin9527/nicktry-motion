@@ -9,9 +9,313 @@
     <meta property="og:title" content="素材使用许可与代码许可 · 尼可动作库"><meta property="og:description" content="个人视频、广告和客户成片可免费使用尼可动作。整库转售须另行授权。代码采用 MIT 许可。">
     <meta property="og:url" content="https://nicktry.com/zh/motions/terms/"><meta property="og:image" content="https://nicktry.com/motions/demo/story.jpg"><meta property="og:type" content="website">
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","inLanguage":"zh-CN","url":"https://nicktry.com/zh/motions/terms/","name":"素材使用许可与代码许可 · 尼可动作库","description":"个人视频、广告和客户成片可免费使用尼可动作。整库转售须另行授权。代码采用 MIT 许可。","creator":{"@type":"Person","name":"Nick Try","url":"https://nicktry.com/"}}</script>
-    <link rel="icon" href="../../../motions/icon.svg"><link rel="stylesheet" href="../../../motions/style.css">
-    <script defer src="../../../motions/icons.js"></script><script defer src="../../../motions/catalog.js"></script><script defer src="../../../motions/app.js"></script>
-    </head><body data-page="terms" data-assets="../../../motions/"><header><div class="wrap bar"><a data-route href="../index.html" class="brand"><img width="35" height="35" src="../../../motions/icon.svg" alt="">尼可动作库</a>
+    <link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTQiIGZpbGw9IiMxMDNiMzgiLz48cGF0aCBmaWxsPSIjNWZlNmI2IiBkPSJNMTAgMzNWMTRjMC0yIDItMyAzLjYtMmwxMy44IDkuNFYxNGMwLTIgMi4yLTMgMy43LTJMNDEgMjNhMiAyIDAgMCAxIDAgMkwzMCAzNmMtMS4zIDEuMy0zLjUuMi0zLjUtMS42VjI4TDE1IDM2Yy0yIDEuNS01IC4zLTUtM1oiLz48cGF0aCBkPSJNMTAgMTQuNXYxOWEyLjUgMi41IDAgMCAwIDQgMi4xbDE1LTkuN2MxLjYtMSAxLjYtMi44IDAtMy44TDE0IDEyLjRhMi41IDIuNSAwIDAgMC00IDIuMVoiIGZpbGw9IiNmZmYiLz48L3N2Zz4K"><style>*{box-sizing:border-box}
+:root{--ink:#142d27;--green:#05634e;--muted:#5b6e67;--paper:#fcfcf8;--mint:#e4f2f0;--line:#dde4dd;--highlight:#ffdb72;--gap:20px;color-scheme:light;scroll-padding-top:90px}
+[hidden]{display:none!important}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ol,figure{margin:0} a{color:inherit;text-decoration:none}
+button,input,select,textarea{color:inherit;font:inherit;min-width:0}
+button,a,select,summary{cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{border:0;padding:0;background:none;text-align:inherit}
+button:disabled{opacity:.25;cursor:default}
+button,a{transition:background .16s,color .16s,box-shadow .16s,transform .16s}
+:focus-visible{outline:3px solid #15836c;outline-offset:4px}
+svg{display:inline-block;width:19px;height:19px;flex:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;fill:none;vertical-align:middle;pointer-events:none}
+img,video{display:block}
+.wrap{width:min(1180px,89vw);margin:auto}
+header{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+.bar,.bar nav,.brand,.inline,.right,.primary,.secondary,#tray,.calls,.square,.eyebrow,.text-action,.section-head,.caption,.head,.pair,.rows li,.search,.find,.options,.options nav,.select,.results,footer .wrap{display:flex;align-items:center}
+.brand{gap:11px;font-size:21px;font-weight:800;letter-spacing:-.055em;white-space:nowrap}
+.bar{height:77px;gap:58px}
+.bar nav{gap:33px;font-weight:550;color:#56665e;font-size:15px}
+.bar nav a{padding:8px 0;white-space:nowrap}
+.bar nav a[aria-current]{color:var(--green);font-weight:720;position:relative}
+.bar nav a[aria-current]::after{content:"";height:3px;width:18px;position:absolute;bottom:0;left:calc(50% - 9px);background:var(--green);border-radius:10px}
+.inline{gap:5px;color:var(--green);font-weight:600;font-size:15px;width:max-content}
+.right{margin-left:auto;gap:30px}
+.right a,footer a.inline{font-size:14px;color:#435951}
+.right a svg,footer a svg{width:15px}
+#tray,.secondary,.square{border:1px solid #ccd7d0;background:transparent}
+#tray{border-radius:24px;padding:0 12px 0 15px;height:41px;gap:7px;font-size:14px;font-weight:600;white-space:nowrap}
+#n{display:grid;place-items:center;min-width:22px;height:22px;padding-inline:5px;border-radius:20px;background:#e6ebe5;font-size:12px;font-weight:700}
+#tray.filled{background:var(--ink);color:white;border-color:var(--ink)}
+#tray.filled span{background:var(--highlight);color:var(--ink)}
+.hero{display:grid;align-items:center;grid-template-columns: .89fr 1.18fr;gap:5%;padding:clamp(50px,5.1vw,78px) 0 clamp(55px,5.5vw,82px)}
+.eyebrow{color:var(--green);font-weight:650;font-size:14px;gap:9px}
+.eyebrow span{opacity:.55}
+h1,h2,h3{font-weight:760}
+.intro h1{font-size:clamp(47px,5.22vw,78px);line-height:1.15;letter-spacing:-.065em;margin:22px 0 23px;-webkit-text-stroke:.022em}
+em{font-style:normal;color:var(--green);background:linear-gradient(transparent 77%,var(--highlight) 77%,var(--highlight) 94%,transparent 94%)}
+.intro p{font-size:clamp(16px,1.36vw,19px);line-height:1.8;color:#4c5e56;letter-spacing:.005em}
+.calls{gap:13px;margin-top:31px}
+.primary,.secondary{height:51px;gap:9px;border-radius:14px;justify-content:center;padding:0 22px;font-weight:620;white-space:nowrap}
+.primary{background:var(--green);color:#fff}
+.primary svg,.secondary svg{width:20px;height:20px}
+.text-action{font-size:13px;font-weight:550;gap:4px;margin-top:16px;color:var(--muted)}
+.text-action svg{width:15px;height:15px}
+.reel{min-width:0;background:white;border-radius:26px;box-shadow:0 9px 30px #29392a0b,0 2px 2px #17483608;overflow:hidden;border:1px solid #1a483218}
+.film{position:relative;background:#ffdf79}
+.film video{width:100%;aspect-ratio:5/3;cursor:pointer}
+#toggle,.clock{position:absolute;bottom:18px;background:#142d27e8;color:#fff;font-weight:550}
+#toggle{left:20px;width:39px;height:39px;display:grid;place-items:center;border-radius:50%}
+#toggle svg,.stage span svg{width:16px;height:16px;fill:currentColor}
+.clock{left:67px;font:13px/39px ui-monospace,"SF Mono",Menlo,monospace;color:var(--ink);background:none;font-weight:650;pointer-events:none}
+#chapters{display:grid;grid-template-columns:repeat(3,1fr);padding:0 17px;gap:8px}
+#chapters button{position:relative;font-size:14px;font-weight:590;color:var(--muted);padding:18px 0;text-align:center}
+#chapters button:before{content:"";display:block;position:absolute;left:0;top:0;width:var(--progress);height:3px;background:var(--green);transition:width .22s linear}
+#chapters button[aria-pressed=true]{color:var(--green);font-weight:730}
+#chapters b{font:600 12px ui-monospace,Menlo,monospace;margin-right:10px;color:#6f8278}
+#chapters button[aria-pressed=true] b{color:var(--green)}
+.section-head,.results,.head,.options,.find,.caption{justify-content:space-between;gap:10px}
+.section-head{margin-bottom:23px}
+h2{font-size:clamp(25px,2.3vw,32px);letter-spacing:-.046em}
+.grid{display:grid;gap:25px var(--gap);grid-template-columns:repeat(5,minmax(0,1fr))}
+.picks{grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.stage{display:flex;align-items:flex-end;justify-content:center;overflow:hidden;width:100%;position:relative;border-radius:18px;aspect-ratio:1.38}
+.stage img,.stage video{width:100%;height:100%;object-fit:contain;object-position:bottom center}
+.stage video{position:absolute;inset:0;background:var(--mint)}
+.stage span{width:31px;height:31px;border-radius:50%;display:grid;place-items:center;position:absolute;left:9px;bottom:9px;background:#fffffff2;color:var(--ink);box-shadow:0 1px 4px #082c2020;transition:opacity .18s;z-index:1}
+.stage span svg{width:13px;height:13px}
+.picks .stage{aspect-ratio:1.04;padding-top:12px}
+.tone0{background:#d3eee1}.tone1{background:#ffdfd8}.tone2{background:#fae9bc}.tone3{background:#d8e9fc}.tone4{background:#e3def8}.tone5{background:#f9e4d1}
+.mint{background:var(--mint)}
+.caption{margin:9px 0 0;gap:6px}
+.name{font-weight:610;font-size:15px;line-height:1.45;letter-spacing:-.025em;flex:1;min-height:38px}
+.square{flex:none;border-radius:50%;width:37px;height:37px;justify-content:center}
+.square[aria-pressed=true]{color:#fff;background:var(--green);border-color:var(--green)}
+.guide{margin-top:70px;border-top:1px solid var(--line);padding:50px 0 60px}
+.guide ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:5%;padding:0;margin:27px 0}
+.guide b{font:bold 14px Menlo,monospace;color:var(--green)}
+.guide h3{display:inline;margin-left:10px;font-size:18px}
+.guide p,.hint,.blank p,#empty p{color:var(--muted);font-size:15px;margin-top:9px;line-height:1.75}
+footer{border-top:1px solid var(--line);color:var(--muted)}
+footer .wrap{gap:20px;font-size:14px;padding:30px 0}
+footer strong{color:var(--ink);font-weight:700}
+footer span{margin-right:auto}
+.catalog{padding:50px 0 70px;min-height:calc(100vh - 160px)}
+.find{margin-bottom:32px}
+.find h1{font-size:42px;letter-spacing:-.05em}
+.search{width:min(540px,55%);gap:12px;padding:0 17px;background:white;border:1px solid #c8d5cd;height:54px;border-radius:16px}
+.search:focus-within{border-color:var(--green);box-shadow:0 0 0 3px #e0eee7}
+.search input{outline:none;background:transparent;padding:0;width:100%;height:100%;border:0}
+.search input::placeholder{color:#6a7971}
+kbd{color:#6e7b73;font:14px Menlo,monospace;padding:3px 7px;background:var(--paper);border:1px solid var(--line);border-radius:6px}
+.options{justify-content:flex-start;gap:8px}
+.options nav{gap:8px;overflow:auto;scrollbar-width:none;padding:3px}
+.options nav button,.select,.parts button{font-size:14px;font-weight:580;padding:0 16px;border:1px solid var(--line);border-radius:24px;height:40px;white-space:nowrap}
+.options nav button:focus-visible{outline-offset:-3px}
+.options nav button[aria-pressed=true],.select.active,.parts button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+.select{gap:6px;position:relative;padding-right:12px}
+.select svg{width:15px}
+.select select{position:absolute;inset:0;opacity:0;width:100%}
+.select:focus-within{outline:2px solid var(--green)}
+.results{font-size:14px;color:var(--muted);margin:28px 0 17px;height:24px}
+#reset{font-size:14px}
+#more{margin:40px auto 0}
+#empty,.blank{padding:60px 0;text-align:center}
+#empty button,.blank button{margin:22px auto 0}
+.blank>svg{color:var(--green);width:42px;height:42px;margin-bottom:16px}
+body:has(dialog[open]){overflow:hidden}
+dialog{border:1px solid var(--line);width:min(535px,94vw);padding:23px 26px 12px;max-height:90vh;max-height:90dvh;color:var(--ink);border-radius:25px;background:white;box-shadow:0 12px 70px #0028182e;overscroll-behavior:contain}
+dialog::backdrop{background:#0a251e66;backdrop-filter:blur(5px)}
+.head h2{font-size:23px}
+.head .square,.rows .square{border:0;background:#f2f5f1}
+.head small{font-size:17px;color:var(--green)}
+.viewer{margin:18px 0;border-radius:15px;overflow:hidden}
+.viewer video{width:100%;height:min(34vh,305px);background:var(--mint);object-fit:contain}
+.parts,.pair{display:flex;gap:9px;flex-wrap:wrap}
+.parts button{padding:0 12px}
+.parts small{opacity:.8}
+.meta{font-size:13px;margin:14px 0}
+.pair button{flex:1;padding:0 13px;height:46px}
+.notice{font-size:13px;color:var(--green);min-height:22px;text-align:center;margin-top:7px}
+.copyBox{margin-top:13px}
+textarea{width:100%;resize:vertical;height:200px;border-radius:12px;border:1px solid var(--line);padding:13px;font-size:14px;line-height:1.7;background:var(--paper);margin:6px 0;overflow-wrap:anywhere}
+summary{font-size:14px;font-weight:620;padding:8px 0}
+.copy{width:100%;margin-top:9px}
+.rows{list-style:none;padding:0;margin:15px 0 0;max-height:38vh;overflow:auto}
+.rows li{gap:6px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}
+.rows li>div{margin:0 auto 0 6px;overflow-wrap:anywhere}
+.rows img{width:60px;height:56px;background:var(--mint);object-fit:contain;object-position:bottom;border-radius:10px}
+.rows li small{display:block;color:var(--muted);font-size:12px}
+.rows .square{width:34px;height:34px}
+#toast:not(:empty){position:fixed;bottom:6vh;left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:12px 18px;border-radius:14px;box-shadow:0 6px 30px #00191222;font-size:14px;white-space:nowrap;z-index:10}
+@media(hover:hover){
+.primary:hover{background:#004737;transform:translateY(-1px)}
+a:hover,.text-action:hover,.name:hover,.bar nav a:hover{color:#078269}
+.square:hover:not(:disabled),.secondary:hover,#tray:not(.filled):hover,.parts button[aria-pressed=false]:hover,.options nav button[aria-pressed=false]:hover{background:#e5f2e9;color:var(--green);border-color:#a7cab9}
+.stage:hover{transform:translateY(-3px);box-shadow:0 8px 20px #1c35280e}
+.stage:hover span{opacity:0}
+}
+@media(max-width:1100px){
+.wrap{width:92vw}.bar{gap:35px}.hero{gap:4%;grid-template-columns:1fr 1.16fr}
+.primary,.secondary{padding:0 16px;font-size:15px}.picks{grid-template-columns:repeat(3,minmax(0,1fr))}
+.picks .stage{aspect-ratio:1.35}.grid:not(.picks){grid-template-columns:repeat(4,minmax(0,1fr))}.options nav button{padding-inline:13px}
+}
+@media(max-width:875px){
+.bar,.bar nav{gap:22px}.right a{display:none}.hero{grid-template-columns:1fr 1.04fr;gap:3%}.wrap{width:93vw}
+.intro h1{font-size:46px}.intro p{font-size:15px}.calls{gap:8px}.calls>*{padding:0 13px;height:47px;font-size:14px}
+#chapters{padding:0 6px;gap:3px}#chapters button{font-size:12px;padding:14px 0}#chapters b{margin-right:4px}
+.grid:not(.picks){grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:750px){
+.wrap{width:min(92vw,570px)}.bar{height:65px;gap:16px}.brand{font-size:17px;gap:7px}.brand img{width:29px;height:29px}
+.bar nav a:not(:nth-child(2)){display:none}.bar nav a[aria-current]::after{content:none}.bar nav a{font-size:14px}
+#tray{padding:0 9px;height:37px;gap:5px;font-size:13px}#tray svg{width:17px}
+.hero{display:block;padding:34px 0 40px}.intro h1{font-size:clamp(40px,10.6vw,58px);margin:15px 0 16px}.intro p{font-size:16px}.eyebrow{font-size:13px;gap:7px}
+.intro{position:relative}.calls{margin-top:20px;gap:10px}.calls>*{flex:auto;padding:0 13px;gap:6px;font-size:15px}
+.text-action{margin-top:12px}.reel{margin-top:22px;border-radius:18px}#toggle{left:12px;bottom:12px;width:34px;height:34px}.clock{bottom:10px;left:54px;font-size:12px}
+.grid,.grid:not(.picks){grid-template-columns:repeat(2,minmax(0,1fr));gap:17px 12px}
+.section-head{margin-bottom:15px}.section-head a{font-size:14px}
+.picks .stage{aspect-ratio:1.04}.stage{border-radius:14px}.name{font-size:14px}.caption{margin-top:5px}.pick{width:36px;height:36px}
+.guide{margin-top:38px;padding:30px 0}.guide ol{display:flex;flex-direction:column;gap:21px;margin:20px 0}.guide h3{font-size:16px}.guide p{margin-top:4px}
+footer .wrap{padding:23px 0;font-size:13px;gap:8px;flex-wrap:wrap}footer a.inline{font-size:12px}
+.catalog{padding:26px 0 45px}.find{display:block;margin-bottom:16px}.find h1{font-size:30px;margin-bottom:14px}.search{width:100%;height:48px;padding:0 11px;border-radius:13px;gap:8px}.search kbd{display:none}
+.options,.options nav{gap:6px}.select,.options nav button{font-size:13px;padding:0 13px;height:38px}.select{background:white;gap:3px}
+.results{margin:15px 0 10px}dialog{padding:18px 16px 9px;border-radius:20px}.head h2{font-size:20px}
+.rows img{width:44px;height:45px}.rows li{font-size:14px;gap:4px}.rows li small{font-size:11px}.rows li>div{margin-left:2px}.pair button{padding:0 6px;font-size:14px;gap:5px}
+}
+@media(max-width:380px){
+.bar{gap:9px}.brand{font-size:16px}.brand img{width:25px;height:25px}#tray svg{display:none}.calls>*{padding:0 9px;font-size:13px}.intro p{font-size:14px}#chapters b{display:none}footer span{display:none}footer strong{margin-right:auto}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important}}
+
+@media(min-width:1101px) and (max-height:900px){
+.hero{padding:44px 0 46px}
+.intro h1{font-size:clamp(56px,5vw,70px);margin:18px 0}
+.calls{margin-top:25px}
+.section-head{margin-bottom:18px}
+}
+@media(min-width:1101px) and (max-width:1250px){.picks .name{font-size:14px}.picks{gap:13px}}
+.options nav button,.select{flex:none}
+.options nav{min-width:0}
+@media(max-width:750px){
+.options nav button:nth-child(n+4){display:none}
+.options nav{padding-inline:0}
+.options nav button,.select{padding-inline:11px}
+.options{justify-content:space-between}
+}
+@media(max-width:369px){.options nav button:nth-child(n+3){display:none}}
+
+/* Bilingual publishing pages */
+.bar{gap:clamp(20px,4vw,55px)}
+.bar nav{gap:clamp(17px,2.1vw,30px)}
+.right{gap:21px}
+.right #language{display:inline-flex;font-size:14px;font-weight:660;white-space:nowrap;color:var(--green)}
+.quickline{display:flex;align-items:center;gap:20px;padding-top:18px}
+.quickline a,.quickline .text-action{display:flex;align-items:center;gap:5px;color:var(--green);font-size:14px;font-weight:600;margin:0}
+.quickline svg,.quickline .text-action svg{height:16px;width:16px}
+html[lang=en] .intro h1{font-size:clamp(40px,4.45vw,65px);font-weight:780;letter-spacing:-.058em;line-height:1.03;-webkit-text-stroke:0}
+html[lang=en] .intro p{max-width:425px;line-height:1.55}
+html[lang=en] .calls>*{padding-inline:16px}
+a.primary:hover{color:white}
+.tutorial,.discovery{border-top:1px solid var(--line);padding:50px 0}
+.guide{padding-bottom:50px}
+.tutorial p,.editorial p,.discovery p{color:var(--muted);max-width:76ch;line-height:1.75}
+.commands{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:26px 0 18px}
+.commands h3{margin-bottom:9px;font-size:17px}
+.tutorial .minor,.editorial .minor{font-size:14px;line-height:1.75;margin:15px 0}
+.snippet{border-radius:14px;background:#eef2eb;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 12px 14px 20px;min-width:0}
+.snippet code{font:14px/1.75 Menlo,Monaco,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+.snippet button{display:flex;align-items:center;gap:6px;white-space:nowrap;flex:none;padding:7px 11px;background:#fff;color:var(--green);font-size:14px;font-weight:630;border-radius:9px}
+.snippet button:hover{background:var(--green);color:white}
+.snippet button svg{width:16px;height:16px}
+.demo-trio{position:relative;overflow:hidden;border-radius:20px}
+.demo-trio video{width:100%;aspect-ratio:3/1}
+.demo-trio>div{display:grid;grid-template-columns:repeat(3,1fr);position:absolute;inset:0 0 auto;width:100%;padding-top:1.2%;pointer-events:none}
+.demo-trio b{display:block;justify-self:center;font-size:clamp(11px,1.1vw,15px);background:#ffffffed;padding:.22em .9em;border-radius:8px}
+.discovery,.resource{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.discovery{justify-content:space-between}
+.discovery p{font-size:15px;padding-top:6px}.discovery .snippet{min-width:320px}
+.editorial{max-width:960px;padding:60px 0}
+.editorial h1{font-size:clamp(34px,4.1vw,54px);letter-spacing:-.055em;line-height:1.13;margin:18px 0 17px}
+.editorial>.demo-trio,.editorial .mock-reel{margin-top:30px}
+.mock-reel{width:min(100%,660px);border-radius:18px}
+.editorial section{border-top:1px solid var(--line);padding-top:34px;margin-top:35px}
+.editorial section p,.editorial section .snippet{margin-top:14px}
+.editorial .snippet{padding-block:18px}
+.resource{margin-top:26px}
+.resource a{max-width:100%;font-size:15px}
+.directory .topics{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0}
+.topics a{font-size:14px;color:var(--green);border:1px solid #bfd5c9;padding:6px 12px;border-radius:22px}
+.topics small,.directory li small{font:12px Menlo,monospace;color:var(--muted)}
+.directory ul{list-style:none;padding:0}
+.directory li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+.directory li>div>a{font-weight:640}
+.directory li>div div{font-size:14px;margin-top:7px;color:var(--muted)}
+.directory li code{font:12px Menlo,monospace;display:inline-block;color:var(--green);margin-inline:4px}
+.directory li>a{white-space:nowrap;color:var(--green);font-size:13px}
+.directory li>a svg{width:15px}
+.directory :target{background:#ffefbd}
+.directory section:target{background:transparent}
+@media(max-width:1080px){
+.bar{gap:20px}.bar nav{gap:16px}.bar nav a{font-size:14px}.right{gap:15px}
+html[lang=en] .calls>*{font-size:14px;padding:0 10px}
+html[lang=en] .primary,html[lang=en] .secondary{gap:6px}
+.commands{grid-template-columns:1fr}
+}
+@media(max-width:960px){
+.bar nav .learn{display:none}.right .gh{display:none}
+.calls>*{padding-inline:12px}.intro p br{display:none}
+}
+@media(max-width:750px){
+.bar,.right{gap:12px}.bar nav{display:none}.right #language{font-size:13px;display:inline-flex}
+.right #tray{height:36px}.right .gh{display:none}
+body:not([data-page=home]) .brand:after{content:none}
+html[lang=en] .intro h1{font-size:clamp(39px,11.6vw,56px)}
+html[lang=en] .intro p{font-size:16px}
+html[lang=en] .calls>*{font-size:14px;padding-inline:8px}
+h1{overflow-wrap:anywhere}
+.intro p br{display:block}
+.snippet{gap:9px;padding:10px 11px 10px 12px;align-items:flex-start;flex-wrap:wrap}
+.snippet code{font-size:13px}
+.snippet button{margin-left:auto}
+.quickline{padding-top:15px}
+.quickline .text-action,.quickline a{font-size:13px}
+.demo-trio{border-radius:12px}.demo-trio b{font-size:11px;padding:.08em .4em;border-radius:4px}
+.editorial{padding:24px 0 42px}.editorial h1{font-size:32px}
+.editorial section{margin-top:24px;padding-top:24px}
+.demotion{max-width:100%}
+.tutorial,.discovery{padding:32px 0}.discovery{gap:16px}.discovery .snippet{min-width:0;width:100%;align-items:center}
+.resource{gap:13px;margin-top:20px}
+.resource a{font-size:14px}.tutorial .section-head{align-items:baseline;flex-wrap:wrap}
+footer .wrap{gap:12px;flex-wrap:wrap}footer span{display:none}footer strong{display:none}
+footer a:last-child{margin-left:auto}
+.pair{flex-wrap:wrap}
+html[lang=en] .name{font-size:13px}
+html[lang=en] .options nav button{padding-inline:9px}
+html[lang=en] .options nav button:nth-child(n+3){display:none}
+}
+@media(max-width:395px){
+html[lang=en] .brand{font-size:15px}
+html[lang=en] .calls{gap:7px}.calls>*{font-size:14px}
+html[lang=en] .calls>*{font-size:13px}
+html[lang=en] .calls svg{width:15px}
+html[lang=en] #tray svg{display:none}
+.intro p{font-size:15px}
+}
+@media(max-width:360px){
+html[lang=en] .calls svg{display:none}
+.intro p{font-size:14px}
+.calls>*{padding-inline:9px;font-size:13px}
+#chapters b{display:none}.quickline{gap:12px}
+}
+
+.manual-title{margin:30px 0 7px}
+.license-note{margin:32px 0 0;font-size:15px;line-height:1.75;color:var(--muted)}
+.license-note .inline,.directory .minor .inline{font-size:inherit;text-decoration:underline;text-underline-offset:.2em}
+.terms{max-width:840px}
+.terms h2{font-size:clamp(22px,3vw,28px)}
+.terms p{max-width:72ch;text-wrap:pretty}
+.terms p.terms-summary{max-width:none;margin:24px 0;padding:18px 22px;background:#e7f4e9;border-radius:14px;color:var(--green)}
+.terms .resource{padding-top:26px;border-top:1px solid var(--line)}
+footer .wrap{flex-wrap:wrap}
+.tutorial>.snippet{margin-top:15px}
+@media(max-width:750px){html[lang=en] .select{max-width:40vw}#moreLabel{overflow:hidden;text-overflow:ellipsis}}
+
+footer p.wrap.disclosure{font-size:13px;line-height:1.65;padding:0 0 25px;margin-top:-6px;display:block;text-wrap:pretty}
+</style>
+    </head><body data-page="terms" data-assets="../../../motions/"><header><div class="wrap bar"><a data-route href="../index.html" class="brand"><img width="35" height="35" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0OCA0OCI+PHJlY3Qgd2lkdGg9IjQ4IiBoZWlnaHQ9IjQ4IiByeD0iMTQiIGZpbGw9IiMxMDNiMzgiLz48cGF0aCBmaWxsPSIjNWZlNmI2IiBkPSJNMTAgMzNWMTRjMC0yIDItMyAzLjYtMmwxMy44IDkuNFYxNGMwLTIgMi4yLTMgMy43LTJMNDEgMjNhMiAyIDAgMCAxIDAgMkwzMCAzNmMtMS4zIDEuMy0zLjUuMi0zLjUtMS42VjI4TDE1IDM2Yy0yIDEuNS01IC4zLTUtM1oiLz48cGF0aCBkPSJNMTAgMTQuNXYxOWEyLjUgMi41IDAgMCAwIDQgMi4xbDE1LTkuN2MxLjYtMSAxLjYtMi44IDAtMy44TDE0IDEyLjRhMi41IDIuNSAwIDAgMC00IDIuMVoiIGZpbGw9IiNmZmYiLz48L3N2Zz4K" alt="">尼可动作库</a>
     <nav><a data-route href="../index.html">首页</a><a data-route href="../library/index.html" id="browse">动作库</a><a data-route href="../create/index.html">制作角色</a><a data-route class="learn" href="../index.html#install">安装 Skill</a></nav>
     <div class="right"><a class="inline gh" href="https://github.com/yangxin9527/nicktry-motion">GitHub <i data-icon="ArrowUpRight"></i></a><a id="language" data-route lang="en" href="../../../motions/terms/index.html">EN</a><button id="tray"><i data-icon="ClipboardList"></i>清单<span id="n">0</span></button></div></div></header><main class="wrap editorial terms">
         <div class="eyebrow"><i data-icon="BookOpen"></i>Nicktry Motion · 使用许可</div>
@@ -19,4 +323,372 @@
         <div class="resource"><a class="inline" href="../../../motions/code-license.txt">代码许可 · MIT</a>
         <a class="inline" href="../../../motions/lucide-license.txt">图标许可 · Lucide</a>
         <a data-route class="inline" href="../library/index.html">去选动作 <i data-icon="ArrowRight"></i></a></div></main><footer><div class="wrap"><strong>尼可动作库</strong><span>nicktry-motion</span><a class="inline" data-route href="index.html">使用许可</a>
-    <a class="inline" data-route href="../directory/index.html">动作索引</a><a class="inline gh" href="https://github.com/yangxin9527/nicktry-motion">GitHub <i data-icon="ArrowUpRight"></i></a><a class="inline" href="https://nicktry.com/zh/">Nicktry.com <i data-icon="ArrowUpRight"></i></a></div><p class="wrap disclosure">人物动作由豆包和即梦 AI 辅助生成，经筛选与抠像处理。发布视频时，请按平台要求标明 AI 生成内容。</p></footer></body></html>
+    <a class="inline" data-route href="../directory/index.html">动作索引</a><a class="inline gh" href="https://github.com/yangxin9527/nicktry-motion">GitHub <i data-icon="ArrowUpRight"></i></a><a class="inline" href="https://nicktry.com/zh/">Nicktry.com <i data-icon="ArrowUpRight"></i></a></div><p class="wrap disclosure">人物动作由豆包和即梦 AI 辅助生成，经筛选与抠像处理。发布视频时，请按平台要求标明 AI 生成内容。</p></footer>
+    <script>// Lucide, see lucide-license.txt
+window.NICK_ICONS={"ArrowUpRight":[["path",{"d":"M7 7h10v10"}],["path",{"d":"M7 17 17 7"}]],"ArrowRight":[["path",{"d":"M5 12h14"}],["path",{"d":"m12 5 7 7-7 7"}]],"ArrowLeft":[["path",{"d":"m12 19-7-7 7-7"}],["path",{"d":"M19 12H5"}]],"ArrowDown":[["path",{"d":"M12 5v14"}],["path",{"d":"m19 12-7 7-7-7"}]],"ArrowUp":[["path",{"d":"m5 12 7-7 7 7"}],["path",{"d":"M12 19V5"}]],"Download":[["path",{"d":"M12 15V3"}],["path",{"d":"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"}],["path",{"d":"m7 10 5 5 5-5"}]],"Check":[["path",{"d":"M20 6 9 17l-5-5"}]],"ChevronDown":[["path",{"d":"m6 9 6 6 6-6"}]],"ChevronLeft":[["path",{"d":"m15 18-6-6 6-6"}]],"ChevronRight":[["path",{"d":"m9 18 6-6-6-6"}]],"Copy":[["rect",{"width":"14","height":"14","x":"8","y":"8","rx":"2","ry":"2"}],["path",{"d":"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"}]],"ClipboardList":[["rect",{"width":"8","height":"4","x":"8","y":"2","rx":"1","ry":"1"}],["path",{"d":"M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"}],["path",{"d":"M12 11h4"}],["path",{"d":"M12 16h4"}],["path",{"d":"M8 11h.01"}],["path",{"d":"M8 16h.01"}]],"Clapperboard":[["path",{"d":"m12.296 3.464 3.02 3.956"}],["path",{"d":"M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z"}],["path",{"d":"M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"}],["path",{"d":"m6.18 5.276 3.1 3.899"}]],"ListVideo":[["path",{"d":"M21 5H3"}],["path",{"d":"M10 12H3"}],["path",{"d":"M10 19H3"}],["path",{"d":"M15 12.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997a1 1 0 0 1-1.517-.86z"}]],"Plus":[["path",{"d":"M5 12h14"}],["path",{"d":"M12 5v14"}]],"Play":[["path",{"d":"M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"}]],"Pause":[["rect",{"x":"14","y":"3","width":"5","height":"18","rx":"1"}],["rect",{"x":"5","y":"3","width":"5","height":"18","rx":"1"}]],"X":[["path",{"d":"M18 6 6 18"}],["path",{"d":"m6 6 12 12"}]],"Search":[["path",{"d":"m21 21-4.34-4.34"}],["circle",{"cx":"11","cy":"11","r":"8"}]],"Sparkles":[["path",{"d":"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"}],["path",{"d":"M20 2v4"}],["path",{"d":"M22 4h-4"}],["circle",{"cx":"4","cy":"20","r":"2"}]],"Maximize2":[["path",{"d":"M15 3h6v6"}],["path",{"d":"m21 3-7 7"}],["path",{"d":"m3 21 7-7"}],["path",{"d":"M9 21H3v-6"}]],"RotateCcw":[["path",{"d":"M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"}],["path",{"d":"M3 3v5h5"}]],"Film":[["rect",{"width":"18","height":"18","x":"3","y":"3","rx":"2"}],["path",{"d":"M7 3v18"}],["path",{"d":"M3 7.5h4"}],["path",{"d":"M3 12h18"}],["path",{"d":"M3 16.5h4"}],["path",{"d":"M17 3v18"}],["path",{"d":"M17 7.5h4"}],["path",{"d":"M17 16.5h4"}]],"BookOpen":[["path",{"d":"M12 7v14"}],["path",{"d":"M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"}]],"Menu":[["path",{"d":"M4 5h16"}],["path",{"d":"M4 12h16"}],["path",{"d":"M4 19h16"}]],"CircleHelp":[["circle",{"cx":"12","cy":"12","r":"10"}],["path",{"d":"M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"}],["path",{"d":"M12 17h.01"}]],"ScanLine":[["path",{"d":"M3 7V5a2 2 0 0 1 2-2h2"}],["path",{"d":"M17 3h2a2 2 0 0 1 2 2v2"}],["path",{"d":"M21 17v2a2 2 0 0 1-2 2h-2"}],["path",{"d":"M7 21H5a2 2 0 0 1-2-2v-2"}],["path",{"d":"M7 12h10"}]],"CheckCheck":[["path",{"d":"M18 6 7 17l-5-5"}],["path",{"d":"m22 10-7.5 7.5L13 16"}]],"ListPlus":[["path",{"d":"M16 5H3"}],["path",{"d":"M11 12H3"}],["path",{"d":"M16 19H3"}],["path",{"d":"M18 9v6"}],["path",{"d":"M21 12h-6"}]],"MoveRight":[["path",{"d":"M18 8L22 12L18 16"}],["path",{"d":"M2 12H22"}]],"MousePointerClick":[["path",{"d":"M14 4.1 12 6"}],["path",{"d":"m5.1 8-2.9-.8"}],["path",{"d":"m6 12-1.9 2"}],["path",{"d":"M7.2 2.2 8 5.1"}],["path",{"d":"M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"}]],"WandSparkles":[["path",{"d":"m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.64a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"}],["path",{"d":"m14 7 3 3"}],["path",{"d":"M5 6v4"}],["path",{"d":"M19 14v4"}],["path",{"d":"M10 2v2"}],["path",{"d":"M7 8H3"}],["path",{"d":"M21 16h-4"}],["path",{"d":"M11 3H9"}]],"LayoutGrid":[["rect",{"width":"7","height":"7","x":"3","y":"3","rx":"1"}],["rect",{"width":"7","height":"7","x":"14","y":"3","rx":"1"}],["rect",{"width":"7","height":"7","x":"14","y":"14","rx":"1"}],["rect",{"width":"7","height":"7","x":"3","y":"14","rx":"1"}]],"Layers":[["path",{"d":"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"}],["path",{"d":"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"}],["path",{"d":"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"}]],"MessageSquareText":[["path",{"d":"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"}],["path",{"d":"M7 11h10"}],["path",{"d":"M7 15h6"}],["path",{"d":"M7 7h8"}]],"FileJson":[["path",{"d":"M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"}],["path",{"d":"M14 2v5a1 1 0 0 0 1 1h5"}],["path",{"d":"M10 12a1 1 0 0 0-1 1v1a1 1 0 0 1-1 1 1 1 0 0 1 1 1v1a1 1 0 0 0 1 1"}],["path",{"d":"M14 18a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1 1 1 0 0 1-1-1v-1a1 1 0 0 0-1-1"}]]};
+
+    window.NICK_COMPACT=[["DB-R01-2","合并两项","牛仔","半身",120,24,[]],["DB-R01-3","向下查看","牛仔","半身",120,24,[]],["DB-R02-3","双手放大","牛仔","半身",120,24,[["01","胸前指尖相对",0,70],["02","张臂瞪眼",70,120]]],["DB-R02-4","侧耳接收","牛仔","半身",120,24,[["01","侧耳倾听",6,78]]],["DB-R03-2","向上翻屏","牛仔","全身",120,24,[]],["DB-R03-3","两掌托住结果","牛仔","全身",120,24,[]],["DB-R03-4","急停示警","牛仔","全身",120,24,[]],["DB-R04-3","双臂缩小","西装","全身",120,24,[]],["DB-R05-1","数值很低","西装","半身",120,24,[]],["DB-R05-2","持续上涨","西装","半身",120,24,[]],["DB-R05-4","突然下滑","西装","半身",120,24,[]],["DB-R06-1","逐条过稿","摄影","半身",120,24,[]],["DB-R06-2","标出问题","摄影","半身",120,24,[]],["DB-R06-3","退回原稿","摄影","半身",120,24,[]],["DB-R06-4","验收通过","摄影","半身",120,24,[]],["DB-R07-1","预备开拍","摄影","全身",120,24,[]],["DB-R07-2","紧急停拍","摄影","全身",120,24,[]],["DB-R07-3","安排走位","摄影","全身",120,24,[]],["DB-R07-4","相机推进","摄影","全身",120,24,[]],["DB-R08-1","拖动鼠标","西装","半身",120,24,[]],["DB-R08-4","校正水平","西装","半身",120,24,[]],["DB-R09-1","捏取放置","蓝灰","半身",120,24,[]],["DB-R09-3","竖掌分栏","蓝灰","半身",120,24,[]],["DB-R09-4","双指打招呼","蓝灰","半身",120,24,[]],["DB-R10-1","相机就绪待机","摄影","全身",120,24,[]],["DB-R10-2","收音监听待机","摄影","全身",120,24,[]],["DB-R10-3","换重心等候","摄影","全身",120,24,[]],["DB-R10-4","微笑呼吸","摄影","全身",120,24,[]],["DB-R11-1","手势上扬","运动","全身",120,24,[]],["DB-R11-2","俯身标低点","运动","全身",120,24,[]],["DB-R11-4","双臂圈定重点","运动","全身",120,24,[]],["DB-R12-1","第一层与第二层","蓝灰","半身",120,24,[]],["DB-R12-3","看掌上方","蓝灰","半身",120,24,[]],["DB-R12-4","有疑问请举手","蓝灰","半身",120,24,[]],["DB-R13-1","向左拉开揭晓","西装","半身",120,24,[]],["DB-R13-4","单掌下压收场","西装","半身",120,24,[]],["DB-R14-1","挑菜闻鲜","牛仔","全身",120,24,[["01","转身看胡萝卜",0,35],["02","凑近闻香",35,65],["03","闭眼微笑",65,120]]],["DB-R14-2","提袋到家","牛仔","全身",120,24,[]],["DB-R14-3","颠勺翻炒","牛仔","全身",120,24,[]],["DB-R14-4","试味点头","牛仔","全身",120,24,[["01","舀起尝味",0,56],["02","捧碗微笑",56,120]]],["DB-C-1","失望垂眼","蓝灰","半身",120,24,[["01","突然愣住",0,20],["02","失望垂眼",20,120]]],["DB-C-2","探头打量","蓝灰","半身",120,24,[]],["DB-C-3","忍笑转头","蓝灰","半身",120,24,[["01","抿嘴忍笑",0,40],["02","转头偷笑",40,120]]],["DB-C-4","松气后惊住","蓝灰","半身",120,24,[["01","闭眼松气",0,25],["02","突然惊住",25,120]]],["DB-E02-1","委屈决堤","牛仔","半身",120,24,[["01","仰头落泪",0,40],["02","抬手擦泪",40,78],["03","擦泪后停在眼下",78,120]]],["DB-E02-2","擦泪振作","牛仔","半身",120,24,[["01","掩面低头",0,32],["02","双手揉眼",32,82],["03","放手振作",82,120]]],["DB-E05-2","冲劲耗尽","运动","全身",120,24,[["01","向右快跑",0,65],["02","停步弯腰",65,120]]],["DB-E10-1","困顿开窍","蓝灰","半身",120,24,[["01","低头思索",0,68],["02","抬头竖指",68,120]]],["DB-E10-2","越想越乱","蓝灰","半身",120,24,[["01","掰手指数数",0,46],["02","皱眉犯难",46,68],["03","双手抱头",68,120]]],["DB-E14-1","不屑转着迷","牛仔","半身",120,24,[["01","后仰斜看",0,24],["02","前倾托腮",24,120]]],["DB-E14-3","不服又认输","牛仔","半身",120,24,[["01","抱臂不服",0,58],["02","垂头认输",58,120]]],["DB-E14-4","惊喜不敢信","牛仔","半身",120,24,[["01","低头看手心",0,81],["02","惊喜捂嘴",81,120]]],["DB-E16-3","挡眼后失落","蓝灰","半身",120,24,[["01","挡眼偷看",0,64],["02","放手愣住",64,96],["03","失落抿嘴",96,120]]],["DB-E16-4","心虚装镇定","蓝灰","半身",120,24,[["01","低头攥拳",0,79],["02","抬头装镇定",79,120]]],["DB-F01-1","新春拜年","新中式","中景",120,24,[]],["DB-F01-2","递上红包","新中式","中景",120,24,[]],["DB-F02-1","元宵提灯","新中式","中景",120,24,[]],["DB-F02-2","捧碗汤圆","新中式","中景",120,24,[]],["DB-F03-1","端午送粽","新中式","中景",120,24,[]],["DB-F04-1","中秋献饼","新中式","中景",120,24,[["01","抬起月饼",0,32],["02","胸前展示月饼",32,120]]],["DB-F04-2","合扇收尾","新中式","中景",120,24,[["01","展扇遮嘴",0,21],["02","合拢折扇",21,46],["03","胸前持扇",46,120]]],["DB-F04-3","捧灯送福","新中式","中景",120,24,[["01","怀中捧灯",0,26],["02","双手送灯",26,120]]],["DB-F04-4","遥指星空","新中式","中景",120,24,[["01","抬眼望上方",0,80],["02","抬手指天",80,120]]],["DB-F05-1","生日许愿","西装","中景",120,24,[]],["DB-F05-2","生日献礼","西装","中景",120,24,[]],["DB-F05-3","吹彩笛","西装","中景",120,24,[]],["DB-F05-4","惊喜戴冠","西装","中景",120,24,[]],["DB-H01-1","正面呼吸","牛仔","半身",120,24,[]],["DB-H01-2","微笑眨眼","牛仔","半身",120,24,[]],["DB-H02-1","看左待机","牛仔","半身",120,24,[]],["DB-H02-2","看右待机","牛仔","半身",120,24,[]],["DB-H03-1","抱臂倾听","西装","中景",120,24,[]],["DB-H03-2","交手等候","西装","中景",120,24,[]],["DB-H04-2","插袋轻晃","蓝灰","全身",120,24,[]],["DB-H06-1","托腮沉思","西装","半身",120,24,[]],["DB-H06-2","低头审视","西装","半身",120,24,[]],["DB-H07-2","屈膝轻弹","运动","全身",120,24,[]],["DB-H08-1","相机待命","摄影","中景",120,24,[]],["DB-H08-3","静听现场","摄影","中景",120,24,[]],["DB-H08-4","背手看远处","摄影","中景",120,24,[]],["DB-H09-1","背手等风","度假","全身",120,24,[]],["DB-H09-4","墨镜轻抬","度假","全身",120,24,[]],["DB-IP01-1","两指招呼","牛仔","半身",120,24,[]],["DB-IP01-2","单眉致意","牛仔","半身",120,24,[]],["DB-IP02-1","亮出手套","牛仔","半身",120,24,[]],["DB-IP02-2","碰拳招呼","牛仔","半身",120,24,[]],["DB-IP04-1","导演取框","摄影","中景",120,24,[]],["DB-IP05-1","灵感敲门","蓝灰","半身",120,24,[]],["DB-IP06-1","折扇亮相","新中式","中景",120,24,[]],["DB-IP06-2","举杯望月","新中式","中景",120,24,[]],["DB-IP06-3","掸袖开场","新中式","中景",120,24,[]],["DB-IP06-4","郑重承诺","新中式","中景",120,24,[]],["DB-J01-1","先说一点","牛仔","半身",120,24,[]],["DB-J01-2","再说两点","牛仔","半身",120,24,[]],["DB-J03-1","先看整体","西装","中景",120,24,[]],["DB-J03-3","缩小范围","西装","中景",120,24,[]],["DB-J03-4","抓住重点","西装","中景",120,24,[]],["DB-J04-2","请你判断","蓝灰","半身",120,24,[]],["DB-J04-3","听听答案","蓝灰","半身",120,24,[]],["DB-J05-1","暂且打住","西装","半身",120,24,[]],["DB-J05-2","这里有误","西装","半身",120,24,[]],["DB-J10-1","我的观点","西装","中景",120,24,[]],["DB-J10-2","你的选择","西装","中景",120,24,[]],["DB-J10-4","交给对方","西装","中景",120,24,[]],["DB-J11-2","里程碑捧杯","牛仔","半身",120,24,[]],["DB-J11-3","保留意见","牛仔","半身",120,24,[]],["DB-J12-1","总结收束","西装","中景",120,24,[]],["DB-J12-2","下期再见","西装","中景",120,24,[]],["DB-J12-3","留下问题","西装","中景",120,24,[]],["DB-J12-4","请记下来","西装","中景",120,24,[]],["DB-LIFE02-1","专心切菜","牛仔","中景",120,24,[]],["DB-LIFE02-2","端盘展示","牛仔","中景",120,24,[["01","端盘展示",0,66],["02","收回餐盘",66,120]]],["DB-LIFE02-3","闻香入迷","牛仔","中景",120,24,[["01","凑近闻香",0,44],["02","捧碗眯眼笑",44,120]]],["DB-LIFE02-4","擦净餐盘","牛仔","中景",120,24,[["01","擦拭餐盘",0,53],["02","举盘检查",53,120]]],["DB-LIFE03-1","推车停步","牛仔","全身",120,24,[]],["DB-LIFE03-2","拿起比价","牛仔","全身",120,24,[]],["DB-LIFE03-3","吃撑扶腰","牛仔","全身",120,24,[["01","双手扶腰",0,26],["02","仰头闭眼",26,120]]],["DB-LIFE03-4","享受烤串","牛仔","全身",120,24,[]],["DB-LIFE05-1","买菜负重","牛仔","半身",120,24,[]],["DB-LIFE05-2","掂量轻重","牛仔","半身",120,24,[["01","轮流掂橙子",0,69],["02","举起橙子",69,120]]],["DB-LIFE05-3","拍掉面粉","牛仔","半身",120,24,[["01","拍掉面粉",0,62],["02","摊手检查",62,120]]],["DB-LIFE05-4","准备下厨","牛仔","半身",120,24,[["01","整理围裙",0,72],["02","抬头站好",72,120]]],["DB-LIFE06-1","找货咦在哪","蓝灰","全身",120,24,[]],["DB-LIFE06-2","扫码结算","蓝灰","全身",120,24,[]],["DB-LIFE06-3","第一口冰饮","蓝灰","全身",120,24,[["01","吸一口冰饮",0,32],["02","捧饮料瞪眼",32,120]]],["DB-LIFE06-4","付款肉痛","蓝灰","全身",120,24,[["01","看手机惊讶",0,22],["02","转看购物袋",22,47],["03","闭眼心疼",47,120]]],["DB-LIFE09-3","护胸防挤","牛仔","全身",120,24,[]],["DB-LIFE10-2","候车犯困","蓝灰","全身",120,24,[["01","坐着犯困",0,28],["02","歪头打盹",28,120]]],["DB-LIFE10-3","突然急刹","蓝灰","全身",120,24,[["01","屈膝站立",0,30],["02","急停撑地",30,58],["03","起身站稳",58,120]]],["DB-LIFE10-4","招车靠边","蓝灰","全身",120,24,[]],["DB-LIFE11-1","骑车用力","运动","全身",120,24,[]],["DB-LIFE11-3","戴好头盔","运动","全身",120,24,[]],["DB-LIFE11-4","看表赶路","运动","全身",120,24,[]],["DB-LIFE15-1","看手机微笑","牛仔","半身",120,24,[["01","低头看手机",0,17],["02","抿嘴微笑",17,43],["03","眯眼笑",43,96]]],["DB-LIFE15-2","双手操作手机","牛仔","半身",120,24,[["01","低头操作手机",0,40],["02","抬眼看前方",40,80],["03","持机侧看",80,120]]],["DB-LIFE15-3","歪头盯手机","牛仔","半身",120,24,[["01","低头盯手机",0,32],["02","歪头瞪眼",32,120]]],["DB-LIFE15-4","举高手机","牛仔","半身",120,24,[["01","胸前握手机",0,30],["02","双手举高手机",30,54],["03","移动手机找角度",54,120]]],["DB-LIFE16-2","后仰玩手机","蓝灰","全身",120,24,[]],["DB-LIFE17-1","抱枕放空","蓝灰","半身",120,24,[["01","抱紧靠枕",0,22],["02","歪头假寐",22,120]]],["DB-LIFE17-2","周末哈欠","蓝灰","半身",120,24,[["01","掩嘴打哈欠",0,55],["02","举臂伸懒腰",55,120]]],["DB-LIFE17-3","睡过闹钟","蓝灰","半身",120,24,[["01","查看闹钟",0,67],["02","看钟瞪大眼",67,120]]],["DB-LIFE17-4","清晨活动肩背","蓝灰","半身",120,24,[["01","向右侧伸展",0,68],["02","向左侧伸展",68,120]]],["DB-LIFE18-1","睡眼惺忪揉眼睛","蓝灰","半身",120,24,[["01","困倦揉眼",0,62],["02","睁眼侧看",62,120]]],["DB-LIFE18-2","喝早茶醒神","蓝灰","半身",120,24,[["01","闭眼举杯",0,62],["02","睁眼喝茶",62,82],["03","放低杯子微笑",82,120]]],["DB-LIFE18-3","闭眼捧脸后坐直","蓝灰","半身",120,24,[["01","正面发呆",0,46],["02","闭眼捧脸",46,84],["03","松手坐直",84,120]]],["DB-LIFE18-4","趴下摆烂","蓝灰","半身",120,24,[["01","双手托腮",0,80],["02","低头趴下",80,120]]],["DB-LIFE25-1","游戏紧张","运动","中景",120,24,[]],["DB-LIFE25-2","跟着过弯","运动","中景",120,24,[["01","转动手柄",0,61],["02","回正握手柄",61,120]]],["DB-LIFE25-3","极限连按","运动","中景",120,24,[]],["DB-LIFE25-4","通关了","运动","中景",120,24,[]],["DB-LIFE26-1","输了抱头","运动","半身",120,24,[["01","惊讶抱头",9,120]]],["DB-LIFE26-2","拍腿懊恼","运动","半身",120,24,[["01","拍腿懊恼",0,38],["02","闭眼泄气",38,120]]],["DB-LIFE26-3","拉开易拉罐","运动","半身",120,24,[]],["DB-LIFE26-4","喝冰汽水","运动","半身",120,24,[["01","仰头喝汽水",0,42],["02","闭眼舒气",42,120]]],["DB-S08-1","侧身走入落位","牛仔","全身",120,24,[]],["DB-S08-2","举手申请发言","牛仔","全身",120,24,[]],["DB-S10-1","指向左方","牛仔","中景",120,24,[]],["DB-S10-2","指向右方","牛仔","中景",120,24,[]],["DB-S11-1","指向上方","牛仔","中景",120,24,[]],["DB-S11-2","指向下方","牛仔","中景",120,24,[]],["DB-S12-1","指向左上","蓝灰","中景",120,24,[]],["DB-S12-2","指向右上","蓝灰","中景",120,24,[]],["DB-S15-1","左右权衡","西装","中景",120,24,[]],["DB-S17-1","抬板揭晓","摄影","中景",120,24,[]],["DB-S17-2","撤掌露脸","摄影","中景",120,24,[["01","前臂遮脸",0,54],["02","移开手露笑",54,120]]],["DB-S18-2","落板揭晓","摄影","半身",120,24,[]],["DB-S19-2","递交成果","牛仔","中景",120,24,[]],["DB-S19-3","框住画面","牛仔","中景",120,24,[]],["DB-S19-4","请往上看","牛仔","中景",120,24,[]],["DB-W01-3","等进度","牛仔","全身",120,24,[]],["DB-W02-1","托腮等渲染","蓝灰","半身",120,24,[]],["DB-W03-1","飞快码字","牛仔","半身",120,24,[]],["DB-W05-1","起笔画稿","摄影","半身",120,24,[]],["DB-W05-2","擦掉重画","摄影","半身",120,24,[]],["DB-W08-1","单耳辨音","摄影","半身",120,24,[["01","抬手扶耳机",0,56],["02","闭眼听音",56,120]]],["DB-W08-2","推子淡出","摄影","半身",120,24,[]],["DB-W12-1","验收盖章","新中式","半身",120,24,[]],["DB-W14-3","放下冲动订单","摄影","半身",120,24,[]],["DB-W14-4","记下一笔","摄影","半身",120,24,[]],["DB-W15-4","成交鞠躬","西装","全身",120,24,[["01","双手交叠",0,35],["02","俯身鞠躬",35,94],["03","直起身",94,120]]],["DB-W16-3","看表催交","牛仔","半身",120,24,[]],["DB-W16-4","婉拒接单","牛仔","半身",120,24,[]],["DB-W20-1","挽袖开工","运动","全身",120,24,[]],["DB-W20-3","移开障碍","运动","全身",120,24,[]],["DB-R01-1","胸前移指向左","牛仔","半身",120,24,[]],["DB-R01-4","俯身侧看","牛仔","半身",120,24,[]],["DB-R02-1","胸前移指向右","牛仔","半身",120,24,[["01","抬手指向右方",0,32],["02","定住指右",32,120]]],["DB-R02-2","从额前指向下方","牛仔","半身",120,24,[["01","手指停在额前",0,20],["02","向下划指",20,55],["03","指向下方",55,120]]],["DB-R03-1","侧让引导","牛仔","全身",120,24,[]],["DB-R04-1","侧身邀请","西装","全身",120,24,[]],["DB-R04-2","向下指点","西装","全身",120,24,[]],["DB-R05-3","张臂稳住横线","西装","半身",120,24,[]],["DB-R08-2","打字吃惊","西装","半身",120,24,[["01","专心打字",0,22],["02","瞪眼咬牙",22,60],["03","松气微笑",60,120]]],["DB-R08-3","握住鼠标","西装","半身",120,24,[]],["DB-R09-2","朝左伸掌","蓝灰","半身",120,24,[]],["DB-R11-3","摊开双手","运动","全身",120,24,[]],["DB-R12-2","展示竖卡","蓝灰","半身",120,24,[]],["DB-R13-2","单手由张到握","西装","半身",120,24,[]],["DB-R13-3","手掌托住盒子","西装","半身",120,24,[]],["DB-A-1","捏合转指向","牛仔","中景",120,24,[]],["DB-A-2","抬指看右上","牛仔","中景",120,24,[]],["DB-B-1","微笑合十","牛仔","中景",120,24,[]],["DB-B-2","单掌拦停","牛仔","中景",120,24,[]],["DB-E01-1","握拳抗议","西装","全身",120,24,[["01","握拳发力",0,60],["02","松劲垂手",60,120]]],["DB-E01-2","按住情绪","西装","全身",120,24,[["01","举拳拦住手腕",0,40],["02","放下双手",40,120]]],["DB-E01-3","叉腰质问","西装","全身",120,24,[["01","叉腰侧看",0,33],["02","背手站直",33,120]]],["DB-E01-4","指过去又放下","西装","全身",120,24,[["01","指向左方",0,48],["02","收手按胸",48,120]]],["DB-E03-1","合拳后放松","蓝灰","全身",120,24,[["01","胸前合拳",0,30],["02","松手摇晃",30,75],["03","站稳",75,120]]],["DB-E03-2","叉腰屈膝后抱臂","蓝灰","全身",120,24,[["01","叉腰站立",0,25],["02","屈膝抱臂",25,64],["03","放手站直",64,120]]],["DB-E03-3","横跨一步","蓝灰","全身",120,24,[["01","抬臂挡脸",0,30],["02","横跨张臂",30,66],["03","收脚站稳",66,120]]],["DB-E03-4","迈步前冲后站稳","蓝灰","全身",120,24,[["01","抬头站立",0,23],["02","迈步前冲",23,61],["03","收手站稳",61,120]]],["DB-E04-1","托腮质疑","摄影","半身",120,24,[["01","歪头质疑",0,39],["02","低头沉思",39,69],["03","托腮侧看",69,120]]],["DB-E04-2","微笑抱臂","摄影","半身",120,24,[["01","眯眼微笑",0,53],["02","抱臂侧笑",53,120]]],["DB-E05-1","伏地喘息","运动","全身",120,24,[]],["DB-E05-4","举臂后鞠躬","运动","全身",120,24,[["01","举臂欢呼",0,38],["02","放下手臂按胸",38,58],["03","低头鞠躬",58,120]]],["DB-E06-1","尝后眯眼","度假","半身",120,24,[["01","尝一口",0,19],["02","闭眼回味",19,43],["03","双手捧心",43,120]]],["DB-E06-2","双手送礼","度假","半身",120,24,[["01","胸前捧礼",0,22],["02","双手送礼",22,120]]],["DB-E07-1","张开双臂","新中式","全身",120,24,[["01","抱臂歪头",0,20],["02","张臂迎接",20,120]]],["DB-E07-2","伸手挽留","新中式","全身",120,24,[["01","伸手挽留",0,58],["02","收手站直",58,120]]],["DB-E07-3","缩肩低头","新中式","全身",120,24,[["01","双手推拒",0,22],["02","缩肩歪头",22,120]]],["DB-E07-4","放下双臂","新中式","全身",120,24,[]],["DB-E08-1","推开小盒","牛仔","半身",120,24,[]],["DB-E09-1","紧握再松手","西装","全身",120,24,[["01","闭眼握拳",0,29],["02","放下双拳",29,120]]],["DB-E09-2","向前出拳","西装","全身",120,24,[["01","低头蓄力",0,16],["02","向前出拳",16,120]]],["DB-E09-3","收手站好","西装","全身",120,24,[]],["DB-E09-4","叉腰微笑","西装","全身",120,24,[]],["DB-E11-1","起身镇定","摄影","全身",120,24,[]],["DB-E11-2","抱头蹲下","摄影","全身",120,24,[["01","站立环顾",0,48],["02","抱头蹲下",48,120]]],["DB-E11-3","摆手后站好","摄影","全身",120,24,[]],["DB-E11-4","坐下放空","摄影","全身",120,24,[["01","站立等候",0,49],["02","坐下放空",49,120]]],["DB-E12-1","侧身双手相握","新中式","半身",120,24,[["01","侧身皱眉",0,37],["02","双手相握侧笑",37,120]]],["DB-E12-2","低头笑","新中式","半身",120,24,[["01","坐着侧看",0,53],["02","抬手微笑",53,87],["03","低头掩嘴笑",87,120]]],["DB-E14-2","闭眼放下手机","牛仔","半身",120,24,[["01","瞪眼看手机",0,43],["02","闭眼蹙眉",43,89],["03","放下手机",89,120]]],["DB-E15-2","踉跄找平衡","运动","全身",120,24,[]],["DB-E15-3","撑地站起","运动","全身",120,24,[["01","单手撑地",0,25],["02","起身站直",25,120]]],["DB-E15-4","服气垂头","运动","全身",120,24,[["01","举拳对峙",0,87],["02","垂头泄气",87,120]]],["DB-E16-1","握手祈求","蓝灰","半身",120,24,[["01","皱眉指人",0,21],["02","合掌恳求",21,120]]],["DB-E16-2","合掌释然","蓝灰","半身",120,24,[["01","握手祈求",0,41],["02","闭眼释然",41,120]]],["DB-E19-1","转身观察","摄影","全身",120,24,[["01","背身站立",0,26],["02","转身观察",26,120]]],["DB-E19-2","交臂后蹲下伸手","摄影","全身",120,24,[["01","交臂站立",0,36],["02","蹲下伸手",36,120]]],["DB-E19-3","抱膝站起","摄影","全身",120,24,[["01","蹲下抱膝",0,72],["02","站起张臂",72,120]]],["DB-E19-4","蹲下再起身","摄影","全身",120,24,[["01","蹲着招手",0,46],["02","抱膝等候",46,93],["03","起身站好",93,120]]],["DB-H04-1","放松站立","蓝灰","全身",120,24,[]],["DB-H05-1","伸掌相邀","牛仔","中景",120,24,[]],["DB-H07-1","站立微动","运动","全身",120,24,[]],["DB-H09-3","抱臂静候","度假","全身",120,24,[]],["DB-IP03-1","扯开衣领","牛仔","中景",120,24,[]],["DB-IP04-2","双掌打板","摄影","中景",120,24,[]],["DB-IP05-2","双手收低","蓝灰","半身",120,24,[]],["DB-J02-1","竖起一指","牛仔","半身",120,24,[]],["DB-J03-2","手掌落下","西装","中景",120,24,[]],["DB-J04-1","摊手询问","蓝灰","半身",120,24,[]],["DB-J04-4","交手等候","蓝灰","半身",120,24,[]],["DB-J05-3","手掌示意","西装","半身",120,24,[]],["DB-J05-4","抬手提醒","西装","半身",120,24,[]],["DB-J06-1","抬掌示范","牛仔","中景",120,24,[]],["DB-J06-2","拇指示意","牛仔","中景",120,24,[]],["DB-J06-3","向前推","牛仔","中景",120,24,[]],["DB-J06-4","回手示意","牛仔","中景",120,24,[]],["DB-J07-1","胸前平掌","西装","中景",120,24,[]],["DB-J07-2","抬掌示高","西装","中景",120,24,[]],["DB-J08-1","抬手托腮沉思","蓝灰","中景",120,24,[["01","抬手托腮",0,31],["02","托腮思考",31,120]]],["DB-J08-2","手指眼旁","蓝灰","中景",120,24,[]],["DB-J10-3","双手收拢","西装","中景",120,24,[]],["DB-J11-1","俯身点头","牛仔","半身",120,24,[]],["DB-J11-4","两指敬礼","牛仔","半身",120,24,[]],["DB-LIFE09-1","双手举环","牛仔","全身",120,24,[]],["DB-LIFE09-2","前伸示意","牛仔","全身",120,24,[]],["DB-LIFE09-4","向前小跑","牛仔","全身",120,24,[]],["DB-LIFE11-2","扶车把站定","运动","全身",120,24,[]],["DB-LIFE13-1","拿起钥匙","摄影","半身",120,24,[["01","转头寻找",0,17],["02","低头摸索",17,41],["03","举起钥匙笑",41,120]]],["DB-LIFE13-2","探门张望","摄影","半身",120,24,[]],["DB-LIFE13-3","从门后探出","摄影","全身",120,24,[]],["DB-LIFE13-4","伸懒腰","摄影","全身",120,24,[["01","举臂伸懒腰",0,43],["02","放下双臂",43,120]]],["DB-LIFE16-1","坐等","蓝灰","全身",120,24,[]],["DB-LIFE16-3","盘腿看手机","蓝灰","全身",120,24,[["01","歪头握手机",0,24],["02","闭眼打盹",24,87],["03","醒来点手机",87,120]]],["DB-LIFE16-4","收手机举拳伸展","蓝灰","全身",120,24,[["01","站着看手机",0,33],["02","收起手机",33,69],["03","举拳伸展",69,120]]],["DB-S01-1","单指向下点","牛仔","中景",120,24,[]],["DB-S02-1","握拳上提","牛仔","中景",120,24,[]],["DB-S02-2","双手收低","牛仔","中景",120,24,[]],["DB-S03-1","抬指向上","蓝灰","半身",120,24,[]],["DB-S03-2","指向侧面","蓝灰","半身",120,24,[]],["DB-S04-1","双掌向前推","牛仔","中景",120,24,[]],["DB-S05-1","单手前伸","牛仔","半身",120,24,[]],["DB-S06-1","朝右点选","蓝灰","半身",120,24,[]],["DB-S06-2","朝左点选","蓝灰","半身",120,24,[]],["DB-S07-1","从左走向中央","牛仔","全身",120,24,[["01","从左走入",0,64],["02","转身站定",64,120]]],["DB-S07-2","从右走向中央","牛仔","全身",120,24,[["01","从右走入",0,64],["02","转身站定",64,120]]],["DB-S09-1","侧身朝左","西装","全身",120,24,[]],["DB-S09-2","侧身朝右","西装","全身",120,24,[]],["DB-S13-1","双手向左下","蓝灰","中景",120,24,[]],["DB-S13-2","双手向右下","蓝灰","中景",120,24,[]],["DB-S14-1","正面托掌","西装","中景",120,24,[]],["DB-S15-2","握拳上举","西装","中景",120,24,[]],["DB-S16-1","立掌拦停","牛仔","中景",120,24,[]],["DB-S18-1","前臂遮脸","摄影","半身",120,24,[]],["DB-S18-3","指向右侧","摄影","半身",120,24,[]],["DB-S18-4","水平拉动","摄影","半身",120,24,[]],["DB-S19-1","单指向侧面","牛仔","中景",120,24,[]],["DB-S20-1","合掌","蓝灰","中景",120,24,[]],["DB-S20-2","提拳示意","蓝灰","中景",120,24,[]],["DB-S20-3","单掌下切","蓝灰","中景",120,24,[]],["DB-S20-4","指向右方","蓝灰","中景",120,24,[]],["DB-W01-1","插袋向前","牛仔","全身",120,24,[]],["DB-W01-2","转身向右","牛仔","全身",120,24,[]],["DB-W01-4","站定转头","牛仔","全身",120,24,[]],["DB-W02-2","握笔等候","蓝灰","半身",120,24,[]],["DB-W04-1","握鼠标操作","西装","半身",120,24,[]],["DB-W06-1","双手取景","牛仔","半身",120,24,[]],["DB-W06-2","双手持物","牛仔","半身",120,24,[]],["DB-W07-1","敲键盘","蓝灰","半身",120,24,[]],["DB-W07-2","监听点按","蓝灰","半身",120,24,[]],["DB-W09-1","跳起落地","蓝灰","全身",120,24,[]],["DB-W09-2","双手握拳","度假","全身",120,24,[]],["DB-W09-3","抬臂出拳","度假","全身",120,24,[]],["DB-W09-4","挥拳侧身","度假","全身",120,24,[]],["DB-W11-1","推开纸张抱臂","西装","半身",120,24,[["01","放下纸张",0,22],["02","把纸推开",22,63],["03","抱臂坐定",63,120]]],["DB-W11-2","合上纸盒","西装","半身",120,24,[]],["DB-W12-2","合上文件夹微笑","新中式","半身",120,24,[["01","阅读文件夹",0,48],["02","合上文件夹",48,72],["03","抱着文件夹笑",72,120]]],["DB-W14-1","投币存钱","摄影","半身",120,24,[]],["DB-W14-2","分配硬币","摄影","半身",120,24,[]],["DB-W15-1","举拳示高","西装","全身",120,24,[]],["DB-W15-2","下蹲示低","西装","全身",120,24,[]],["DB-W15-3","侧身迎客","西装","全身",120,24,[]],["DB-W16-1","接过文件夹","牛仔","半身",120,24,[]],["DB-W16-2","单指向右","牛仔","半身",120,24,[]],["DB-W20-2","双手搬箱","运动","全身",120,24,[]],["DB-W20-4","双手掸灰","运动","全身",120,24,[]],["JM-BONUS01-1","西装歪头点赞","西装","全身",120,24,[["01","竖拇指",16,55],["02","收回点赞手势",90,116]]],["JM-BONUS01-2","交叉双臂摇头","西装","全身",120,24,[["01","交叉否定",15,68]]],["JM-BONUS01-3","仰头摊手叹气","西装","全身",120,24,[["01","摊手无奈",24,71]]],["JM-BONUS01-4","低头思索后举指","西装","全身",120,24,[["01","低头想事",0,27],["02","举指示意",27,68],["03","叉腰收手",68,114]]],["JM-BONUS02-1","笑着鼓掌再握拳","牛仔衬衫","半身",120,24,[["01","笑着鼓掌",6,62],["02","握拳收势",62,100]]],["JM-BONUS02-2","闭眼揉太阳穴","牛仔衬衫","半身",120,24,[["01","揉太阳穴",15,76],["02","垂手叹气",76,111]]],["JM-BONUS02-3","侧头举手听","牛仔衬衫","半身",120,24,[["01","脸红露齿笑",5,28],["02","侧耳听",25,95],["03","放下手回正",94,119]]],["JM-BONUS02-4","委屈比心后眨眼","牛仔衬衫","半身",120,24,[["01","委屈比心",7,73],["02","歪头眨眼",74,111]]],["JM-BONUS03-1","单手拍向掌心","摄影马甲","全身",120,24,[["01","抬手拍掌",0,30]]],["JM-BONUS03-2","抬手比OK","摄影马甲","全身",120,24,[["01","举手比OK",21,71]]],["JM-BONUS03-3","拍掌后托腮","摄影马甲","全身",120,24,[["01","拍掌",0,26],["02","托腮思考",28,80]]],["JM-BONUS03-4","高举手臂挥别","摄影马甲","全身",120,24,[["01","举手挥别",62,119]]],["JM-BONUS04-2","闭眼扶额叹气","蓝绒套装","半身",120,24,[["01","闭眼扶额",8,66],["02","放手叹气",68,105]]],["JM-BONUS04-3","严肃侧耳后偷笑","蓝绒套装","半身",120,24,[["01","侧耳听",18,76],["02","斜眼偷笑",77,105]]],["JM-BONUS04-4","歪头眨眼比心","蓝绒套装","半身",120,24,[["01","双手比心",16,56],["02","歪头眨眼",56,94]]],["JM-BONUS05-1","西装微笑鼓掌","西装","半身",120,24,[["01","鼓掌",19,72]]],["JM-BONUS05-2","歪头揉太阳穴","西装","半身",120,24,[["01","揉太阳穴",19,79],["02","叹气回神",80,115]]],["JM-BONUS05-3","侧身拢耳微笑","西装","半身",120,24,[["01","侧身听",27,99]]],["JM-BONUS05-4","闭眼微笑比心","西装","半身",120,24,[["01","举手比心",29,72],["02","歪头微笑",73,111]]],["JM-BONUS06-1","闭眼笑着鼓掌","摄影马甲","半身",120,24,[["01","开心鼓掌",4,55],["02","握拳收手",55,91]]],["JM-BONUS06-2","皱眉扶额后呼气","摄影马甲","半身",120,24,[["01","扶额难受",16,71],["02","放手呼气",72,104]]],["JM-BONUS06-3","侧身拢耳听","摄影马甲","半身",120,24,[["01","侧耳听",28,104]]],["JM-BONUS06-4","闭眼比心再睁眼","摄影马甲","半身",120,24,[["01","闭眼比心",7,69],["02","睁眼歪头",73,101]]],["JM-BONUS07-1","挑眉竖拇指","蓝绒套装","半身",120,24,[["01","举手点赞",20,67],["02","放下手",86,110]]],["JM-BONUS07-2","皱眉交叉双臂","蓝绒套装","半身",120,24,[["01","双臂打叉",25,71]]],["JM-BONUS07-3","两次歪头摊手","蓝绒套装","半身",120,24,[["01","无奈摊手",25,69],["02","左右瞟",69,95],["03","再次摊手",95,120]]],["JM-BONUS07-4","举指后收回胸前","蓝绒套装","半身",120,24,[["01","举指示意",23,76],["02","收指回胸",90,120]]],["JM-BONUS08-1","微笑竖拇指","牛仔衬衫","全身",120,24,[["01","抬手点赞",26,63],["02","放下手",90,116]]],["JM-BONUS08-2","交叉双臂说不","牛仔衬衫","全身",120,24,[["01","交叉摇头",25,75]]],["JM-BONUS08-3","歪头笑着摊手","牛仔衬衫","全身",120,24,[["01","低头摊手",24,65],["02","摊手微笑",67,114]]],["JM-BONUS08-4","举指提醒后收手","牛仔衬衫","全身",120,24,[["01","举指提醒",26,76],["02","收手回胸",93,120]]],["JM-BONUS09-1","红衣歪头点赞","红唐装","全身",120,24,[["01","歪头点赞",13,55],["02","放下手",90,112]]],["JM-BONUS09-2","红衣双臂打叉","红唐装","全身",120,24,[["01","打叉否定",29,76]]],["JM-BONUS09-3","歪头蹙眉摊手","红唐装","全身",120,24,[["01","抬头摊手",31,71],["02","无奈停留",73,116]]],["JM-BONUS09-4","抬头举指后收手","红唐装","全身",120,24,[["01","举指向上",62,104],["02","收手微笑",102,120]]],["JM-BONUS10-1","红衣挥手后按胸","红唐装","半身",120,24,[["01","挥手招呼",14,66],["02","手按胸口",67,97]]],["JM-BONUS10-2","红衣向下点再竖指","红唐装","半身",120,24,[["01","向下点",23,57],["02","竖指提醒",57,94]]],["JM-BONUS10-3","手指比一二","红唐装","半身",120,24,[["01","比一",19,49],["02","比二",50,99]]],["JM-BONUS10-4","鞠躬后挥手","红唐装","半身",120,24,[["01","鞠躬",73,108],["02","挥手",104,120]]],["JM-BONUS11-1","西装挥手后按胸","西装","半身",120,24,[["01","挥手招呼",14,66],["02","闭眼按胸",65,99]]],["JM-BONUS11-2","皱眉下指再举指","西装","半身",120,24,[["01","向下指",16,56],["02","竖指提醒",58,95]]],["JM-BONUS11-3","依次比一二三","西装","半身",120,24,[["01","数到三",20,93],["02","比三停留",54,92]]],["JM-BONUS11-4","深鞠躬后挥手","西装","半身",120,24,[["01","鞠躬",31,103],["02","起身挥手",93,120]]],["JM-NY01-1","拱手拜年","红唐装","全身",120,24,[["01","拱手鞠躬",17,71],["02","拱手微笑",67,101]]],["JM-NY01-2","合掌再张臂欢迎","红唐装","全身",120,24,[["01","开心合掌",28,77],["02","张臂欢迎",77,113]]],["JM-NY01-3","捂耳后咧嘴笑","红唐装","全身",120,24,[["01","双手捂耳",24,79],["02","放手大笑",79,111]]],["JM-NY01-4","惊讶张臂再握拳","红唐装","全身",120,24,[["01","吃惊张臂",25,79],["02","屈膝欢笑",79,120]]],["JM-NY03-2","单手变双手点赞","红卫衣","半身",120,24,[["01","单手点赞",4,36],["02","双手点赞",35,91]]],["JM-NY03-3","拆开红色礼盒","红卫衣","半身",120,24,[["01","拆盒",16,54],["02","惊喜合掌",54,80],["03","张臂双手点赞",80,105]]],["JM-NY03-4","鞠躬起身后挥手","红卫衣","全身",120,24,[["01","鞠躬",26,82],["02","挥手",86,118]]],["JM-NY05-1","仰头指向左上","红唐装","半身",120,24,[["01","仰头张望",0,52],["02","向上指",52,91],["03","眨眼回正",91,117]]],["JM-NY05-2","双手向前捧出","红唐装","半身",120,24,[["01","翻掌捧出",9,63],["02","歪头递出",64,100]]],["JM-NY05-3","仰头伸手再拢回","红唐装","全身",120,24,[["01","仰头伸手",6,44],["02","收手抱在胸前",43,89]]],["JM-NY05-4","蹲身跳起张臂","红唐装","全身",120,24,[["01","蹲下蓄力",5,37],["02","跳起欢呼",60,113]]],["JM-Q01-R-1","看腕后指向右上","牛仔衬衫","中景",120,24,[["01","看手腕",0,26],["02","转身指右上",27,81]]],["JM-Q01-R-2","捏指后向右甩手","牛仔衬衫","中景",120,24,[["01","捏起",26,63],["02","向右甩手",62,98],["03","向右抛折纸",72,82]]],["JM-Q01-R-3","惊讶伸掌拦住","牛仔衬衫","中景",120,24,[["01","侧目微笑",7,44],["02","双掌阻拦",44,92]]],["JM-Q01-R-4","先单手再双手摊开","牛仔衬衫","中景",120,24,[["01","低头摊手",6,53],["02","无奈张口",71,99],["03","歪头一笑",97,120]]],["JM-Q03-1","揉眼打盹后惊醒","蓝绒套装","半身",120,24,[["01","揉眼",0,29],["02","低头打盹",29,62],["03","猛然惊醒",58,89]]],["JM-Q03-2","看手机后微笑","蓝绒套装","半身",120,24,[["01","盯屏阅读",8,53],["02","抬眼微笑",52,90]]],["JM-Q03-3","托腮后举指想通","蓝绒套装","半身",120,24,[["01","托腮思考",10,69],["02","恍然举指",69,107]]],["JM-Q03-4","侧目憋笑再揉眼","蓝绒套装","半身",120,24,[["01","侧目憋笑",27,74],["02","弯腰笑",74,104],["03","抹眼笑",103,120]]],["JM-Q04-1","向右起跑","蓝绒套装","全身",120,24,[["01","屈膝起跑",2,34],["02","大步奔跑",35,116]]],["JM-Q04-2","向左走后急停","蓝绒套装","全身",120,24,[["01","张臂急停",14,68],["02","起身站稳",69,115]]],["JM-Q04-3","举拳跳起欢呼","蓝绒套装","全身",120,24,[["01","举拳跳起",29,91]]],["JM-Q04-4","用衣袖擦额","蓝绒套装","全身",120,24,[["01","抬臂擦脸",19,79],["02","放下手呼气",78,109]]],["JM-Q06-1","双掌向前推","摄影马甲","全身",120,24,[["01","抬掌前推",6,50],["02","双手放下",78,108]]],["JM-Q06-2","张臂合掌后松开","摄影马甲","全身",120,24,[["01","双掌拍合",6,39],["02","松手微笑",37,73]]],["JM-Q06-3","前倾侧耳听","摄影马甲","全身",120,24,[["01","探身侧耳",15,67],["02","微笑回正",68,105]]],["JM-Q06-4","侧看后歪头点赞","摄影马甲","全身",120,24,[["01","侧目观察",25,63],["02","竖拇指",81,119]]],["JM-Q07-1","低头后瞪眼张嘴","西装","半身",120,24,[["01","抬头吃惊",9,48],["02","张嘴惊讶",53,93]]],["JM-Q07-2","侧目伸掌下压","西装","半身",120,24,[["01","伸掌示意",14,46],["02","歪头怀疑",48,95]]],["JM-Q07-3","翻掌露出惊喜","西装","半身",120,24,[["01","翻掌惊喜",35,79],["02","收手微笑",78,108]]],["JM-Q07-4","摸后脑尴尬笑","西装","半身",120,24,[["01","犹豫侧目",26,58],["02","摸头苦笑",57,111]]],["JM-Q08-1","向右送出纸片","西装","半身",120,24,[["01","递出纸片",0,25]]],["JM-Q08-2","抬手接住纸片","西装","半身",120,24,[["01","仰头接纸",19,50],["02","双手捧纸",51,91]]],["JM-Q08-3","低头看腕后举指","西装","半身",120,24,[["01","低头看腕",39,59],["02","举指示意",55,86]]],["JM-Q08-4","向右上抛纸飞机","西装","半身",120,24,[["01","抛出纸飞机",76,109]]],["JM-Q09-1","提起公文包迈步","牛仔衬衫","全身",120,24,[["01","提包出发",0,46]]],["JM-Q09-2","坐下读资料","牛仔衬衫","中景",120,24,[["01","坐下看资料",5,36],["02","扫读资料",37,82],["03","抬眼微笑",82,112]]],["JM-Q09-3","低头写字再合本","牛仔衬衫","半身",120,24,[["01","写笔记",0,56],["02","侧目思考",57,80],["03","合本抬头",88,119]]],["JM-Q09-4","低头看手机后收起","牛仔衬衫","中景",120,24,[["01","专注看手机",6,51],["02","收起手机",59,102]]],["JM-Q10-1","挥手后按胸","蓝绒套装","半身",120,24,[["01","挥手欢迎",17,67],["02","手按胸口",66,98]]],["JM-Q10-2","向下点再竖指","蓝绒套装","半身",120,24,[["01","向下点",7,42],["02","举指提醒",42,93]]],["JM-Q10-3","先比一再比二","蓝绒套装","半身",120,24,[["01","比一",20,57],["02","比二",59,101]]],["JM-Q10-4","仰头伸懒腰","蓝绒套装","半身",120,24,[["01","伸懒腰",15,64],["02","张臂放下",64,112]]],["JM-Q11-1","笑着举杯再喝一口","牛仔衬衫","中景",120,24,[["01","举杯庆祝",10,52],["02","闭眼喝一口",51,97]]],["JM-Q11-2","撕开纸张再松手","牛仔衬衫","中景",120,24,[["01","撕开纸张",29,78],["02","松手叹气",74,104]]],["JM-Q11-3","侧身回头再招手","牛仔衬衫","全身",120,24,[["01","回头看",23,59],["02","举手招呼",76,120]]],["JM-Q11-4","弯腰大笑后擦眼","牛仔衬衫","全身",120,24,[["01","弯腰大笑",28,73],["02","抹眼笑",72,110]]],["JM-R-Q02-1","交替挥拳突然停住","牛仔衬衫","中景",120,24,[["01","双拳交替",21,68],["02","张手愣住",67,104]]],["JM-R-Q02-2","扫视后指向画左","牛仔衬衫","中景",120,24,[["01","仰头扫视",8,57],["02","指向画左",74,120]]],["JM-R-Q02-3","低头翻腕后伸掌","牛仔衬衫","全身",120,24,[["01","低头翻腕",5,43],["02","向右伸手松开",49,98]]],["JM-R-Q02-4","横扫后指向左侧","牛仔衬衫","全身",120,24,[["01","横扫指左",35,101]]],["JM-R-Q05-A-1","举起相机取景","摄影马甲","全身",120,24,[["01","举机取景",10,61],["02","放低相机抬眼",63,99]]],["JM-R-Q05-A-2","查看相机后皱眉","摄影马甲","全身",120,24,[["01","拿起相机查看",3,55],["02","皱眉放下",70,119]]],["JM-R-Q05-B-1","闭眼摆手叫停","摄影马甲","全身",120,24,[["01","摆手叫停",25,74]]],["JM-R-Q05-B-2","双手比框取景","摄影马甲","全身",120,24,[["01","左右观察",6,32],["02","双手取景",33,83]]],["JM-WORK01-1","震惊后垂手失落","牛仔衬衫","半身",120,24,[["01","瞪眼吃惊",0,46],["02","垂手失落",47,90]]],["JM-WORK01-2","歪头疑惑后拍掌举指","牛仔衬衫","半身",120,24,[["01","歪头疑惑",0,34],["02","开心拍掌",34,59],["03","举指提醒",58,85]]],["JM-WORK01-3","吃惊后闭眼捂脸","牛仔衬衫","半身",120,24,[["01","突然吃惊",0,42],["02","低头扶额",42,98]]],["JM-WORK01-4","歪头抱臂得意笑","牛仔衬衫","中景",120,24,[["01","抱臂得意",74,120]]],["JM-WORK02-1","屈膝瞪眼后站直","西装","全身",120,24,[["01","屈膝震惊",6,51],["02","站直回神",50,79]]],["JM-WORK02-2","拍掌后笑着举指","西装","全身",120,24,[["01","歪头合掌",4,38],["02","举指一笑",37,76]]],["JM-WORK02-3","低头扶额后垂手","西装","全身",120,24,[["01","扶额无奈",11,62],["02","放手失落",61,101]]],["JM-WORK02-4","抱臂挑眉后闭眼笑","西装","全身",120,24,[["01","抱臂挑眉",3,38],["02","闭眼得意",58,94]]],["JM-WORK03-1","看手腕后叉腰叹气","蓝绒套装","全身",120,24,[["01","看手腕催促",4,36],["02","焦急等待",36,81],["03","叉腰叹气",84,117]]],["JM-WORK03-2","遮眼张望后摊手","蓝绒套装","全身",120,24,[["01","左右寻找",21,60],["02","摊手无奈",59,100]]],["JM-WORK03-3","双手按胸松口气","蓝绒套装","全身",120,24,[["01","闭眼按胸",26,73],["02","睁眼放松",74,109]]],["JM-WORK03-4","双拳打气再摊手","蓝绒套装","全身",120,24,[["01","握拳加油",23,58],["02","摊手再握拳",59,98]]],["JM-WORK04-1","看手腕后叉腰喊话","摄影马甲","全身",120,24,[["01","看腕催促",3,29],["02","叉腰喊话",28,65],["03","表情转缓",77,111]]],["JM-WORK04-2","搭手张望后摊手","摄影马甲","全身",120,24,[["01","搭手寻找",24,53],["02","无奈摊手",53,79]]],["JM-WORK04-3","呼气后双手按胸","摄影马甲","全身",120,24,[["01","张嘴呼气",37,65],["02","按胸微笑",65,97]]],["JM-WORK04-4","双拳下拉打气","摄影马甲","全身",120,24,[["01","握拳加油",77,115]]]];
+    'use strict';
+(() => {
+  const $ = s => document.querySelector(s);
+  const all = s => [...document.querySelectorAll(s)];
+  const {page,assets:root}=document.body.dataset;
+  const home=page==='home';
+  const cn=document.documentElement.lang==='zh-CN';
+  const t=(zh,en)=>cn?zh:en;
+  const site=/^https?:$/.test(location.protocol);
+  const base = new URL(root,location.href);
+  const publicSite=base.origin==='https://nicktry.com' && base.pathname==='/motions/';
+  const data=window.NICK_COMPACT ? window.NICK_COMPACT.map(([id,title,outfit,shot,frames,fps,parts])=>({
+    id,title,outfit,shot,frames,fps,poster:'posters/'+id+'.webp',clip:'clips/'+id+'.webm',video:'previews/'+id+'.mp4',
+    parts:parts.map(([part,label,start,end])=>({id:id+'@'+part,label,start,end}))
+  })) : window.NICK_MOTIONS.map(a=>({
+    ...a,title:t(a.title,a.titleEn),category:t(a.category,a.categoryEn),outfit:t(a.outfit,a.outfitEn),shot:t(a.shot,a.shotEn),
+    keywords:[a.keywords,a.titleEn,a.categoryEn,a.outfitEn,a.shotEn,a.keywordsEn,...a.parts.map(p=>p.labelEn)].join(' '),
+    parts:a.parts.map(p=>({...p,labelZh:p.label,label:t(p.label,p.labelEn)}))
+  }));
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const net=navigator.connection;
+  const firstByte=performance.getEntriesByType('navigation')[0]?.responseStart||0;
+  const constrained=site && (net?.saveData || /2g|3g/.test(net?.effectiveType||'') ||
+    (net?.downlink>0 && net.downlink<2) || net?.rtt>350 || firstByte>1600);
+  const canAutoPlay=()=>!still.matches && !constrained;
+  const observeView=(element,fn)=>{
+    if(!('IntersectionObserver' in window)){fn(true);return;}
+    const watcher=new IntersectionObserver(([entry])=>fn(entry.isIntersecting && entry.intersectionRatio>=0.2),{threshold:[0,0.2]});
+    watcher.observe(element);
+  };
+  const db = new Map();
+  for (const a of data) {
+    db.set(a.id, {a,id:a.id,label:a.title,start:0,end:a.frames});
+    for (const p of a.parts) db.set(p.id,{a,...p});
+  }
+  const hot = ['DB-R02-3','JM-BONUS04-4','DB-LIFE06-4','DB-LIFE25-4','JM-Q03-3','DB-F01-2'];
+  const startOrder = ['DB-IP04-1','DB-LIFE06-4','JM-BONUS04-4','JM-Q04-3','DB-LIFE15-1','DB-LIFE26-1','DB-R02-3','DB-IP01-1','DB-E02-1','DB-F01-2','JM-Q03-3','JM-BONUS01-3','DB-LIFE25-4','DB-LIFE17-3','DB-LIFE18-4'];
+  const sources = ['DB-IP04-1','DB-LIFE26-1@01','JM-Q04-3@01'];
+  const script=t(['这条口播，一遍就过。','等一下，没按录制？','第 38 遍，开拍！'],['Nailed it. One take.','Wait… No REC?!','Take 38. Action!']);
+  function icon(k){
+    const nodes = window.NICK_ICONS[k].map(([tag,attrs]) => '<'+tag+' '+Object.entries(attrs).map(([key,val])=>key+'="'+val+'"').join(' ')+'/>').join('');
+    return '<svg viewBox="0 0 24 24" aria-hidden="true">'+nodes+'</svg>';
+  }
+  const close = '<button class="square" data-close aria-label="'+t('关闭','Close')+'">'+icon('X')+'</button>';
+  document.body.insertAdjacentHTML('beforeend','<dialog id="detail" aria-labelledby="detail-title"></dialog><dialog id="list" aria-labelledby="list-title"></dialog><dialog id="sample" aria-labelledby="sample-title"></dialog><div id="toast" role="status"></div>');
+  all('[data-icon]').forEach(i=>i.outerHTML=icon(i.dataset.icon));
+  const list=$('#list'), detail=$('#detail'), sample=$('#sample');
+  const params=new URLSearchParams(location.search);
+  const key='nicktry-motion.pick.v2';
+  let selection=[];
+  function read() {
+    try {
+      const ids=JSON.parse(localStorage.getItem(key));
+      if(Array.isArray(ids)) return [...new Set(ids.filter(id=>db.has(id)))];
+    } catch {}
+    return [];
+  }
+  const incoming=site ? params.get('pick') : (history.state?.nickPick ?? params.get('pick'));
+  selection = incoming == null ? read() : [...new Set(incoming.split(',').filter(id=>db.has(id)))];
+  const routes=all('[data-route]').map(el=>[el,new URL(el.href)]);
+  function sync() {
+    // Keep refresh and back/forward navigation in sync even with file: storage isolation.
+    try {history.replaceState({...history.state,nickPick:selection.join(',')},'');} catch {}
+    try { localStorage.setItem(key,JSON.stringify(selection)); } catch {}
+    // file: storage may be separate for each HTML page, so carry the list across offline links.
+    for (const [link,from] of routes) {
+      const url=new URL(from);
+      if (site) url.pathname=url.pathname.replace(/index\.html$/,'');
+      if (link.id==='language' && page==='library') {
+        const term=$('#query').value;
+        if(term) url.searchParams.set('q',term);
+      }
+      if (!site) url.searchParams.set('pick',selection.join(','));
+      link.href=url.href;
+    }
+    $('#n').textContent=selection.length;
+    $('#tray').classList.toggle('filled',selection.length>0);
+    all('[data-toggle]').forEach(btn=>{
+      const id=btn.dataset.toggle, yes=selection.includes(id), label=db.get(id).label;
+      btn.setAttribute('aria-pressed',yes);
+      btn.setAttribute('aria-label',(yes?t("从清单移除","Remove from list"):t("选入清单","Add to list"))+'「'+label+'」');
+      btn.title=yes?t("从清单移除","Remove from list"):t("选入清单","Add to list");
+      btn.innerHTML=icon(yes?'Check':'Plus')+(btn.classList.contains('square')?'':(yes?t("已选入清单","In list"):t("选入清单","Add to list")));
+    });
+  }
+  function note(message,host){
+    const box=host?.querySelector('.notice') || $('#toast');
+    clearTimeout(box.timer); box.textContent=message; box.hidden=false;
+    box.timer=setTimeout(()=>{box.textContent='';},3000);
+  }
+  function toggle(id) {
+    const i=selection.indexOf(id);
+    if(i<0) selection.push(id); else selection.splice(i,1);
+    sync();
+    note(i<0?t('已选「'+db.get(id).label+'」 · 清单 '+selection.length+' 项','Added to list · '+selection.length):t('已移出清单','Removed from list'),detail.open?detail:null);
+  }
+  function promptFor(ids,example=false){
+    const media = path=>publicSite?new URL(path,base).href:'motions/'+path;
+    const lines = [
+      example?t('请用尼可动作库做一段 7.5 秒的三镜头短片，每镜 2.5 秒，按下面的台词加字幕和对应透明人物。每镜用给出的 60 帧，优先于编号默认长度。','Use Nicktry Motion to make three 2.5-second shots with these captions. Use the 60-frame ranges below in place of default segment lengths.')
+      :t('用尼可动作库给我的视频配动作。按清单顺序找对应的情绪和停顿，动作之间留出空白。','Add Nicktry Motion reactions to my video in this order. Match the dialogue and pauses, leaving gaps between gestures.'),
+      t('优先使用已安装的 nicktry-motion Skill 按编号查找。','Look up the IDs with the nicktry-motion skill if installed.'),
+      publicSite?t('索引 ','Catalog ')+media('catalog.json')+t('。可直接按下方地址获取所选文件。','. Use the clip links below.')
+        :t('也可读取解压目录中的 SKILL.md 和 motions/catalog.json，按以下路径取素材。缺少文件请告诉我。','Alternatively read SKILL.md and motions/catalog.json in the unzipped project. Ask me for any missing files.'),
+      t('透明 WebM（VP9 Alpha），24 帧/秒。从 0 计，包含起始帧，不含结束帧。','Transparent VP9 WebM at 24 fps. Zero-based frames, start inclusive, end exclusive.')
+    ];
+    ids.forEach((id,i)=>{
+      const item=db.get(id);
+      const end=example?item.start+60:item.end;
+      const label=item.label===item.a.title?item.label:item.a.title+' / '+item.label;
+      lines.push((i+1)+'. '+(example?'“'+script[i]+'” ':'')+id+' '+label+' ['+item.start+', '+end+'), '+Number(((end-item.start)/item.a.fps).toFixed(3))+t(' 秒。',' s. ')+media(item.a.clip));
+    });
+    lines.push(example?t('字幕在左，动作在右。背景依次用暖黄、珊瑚粉、薄荷绿。','Captions on the left, character on the right. Use warm yellow, coral and mint backgrounds in order.'):t('避开人脸和字幕，保留原声。先给出台词、时间点、动作和位置的对照。能剪辑时另存预览，保留原片。','Avoid faces and captions. Keep the original audio. List the lines, timecodes, actions and placement. Render a separate preview if editing is available.'));
+    lines.push(t('使用 FFmpeg 时，在每个透明输入的 -i 前指定 -c:v libvpx-vp9，先按源帧截取。不能执行时请说明限制。','In FFmpeg put -c:v libvpx-vp9 before each transparent input -i. Trim in source frames first. Explain any limitations.'));
+    return lines.join('\n');
+  }
+  function promptPanel(ids,example=false){
+    return '<div class="copyBox"><details '+(example?'open':'')+'><summary>'+t('查看完整提示词','Show full prompt')+'</summary><textarea readonly aria-label="'+t('完整提示词','Full prompt')+'" spellcheck="false">'+promptFor(ids,example)+'</textarea></details><button class="primary copy">'+icon('Copy')+t('复制','Copy ')+(example?t('示例','example '):t('整段','full '))+'' + t('提示词','prompt') + '</button><p class="notice" role="status"></p></div>';
+  }
+  async function copyFrom(host) {
+    const area=host.querySelector('textarea'), box=host.querySelector('details');
+    let ok=false;
+    try { await navigator.clipboard.writeText(area.value); ok=true; } catch {
+      const wasOpen=box.open; box.hidden=false; box.open=true; area.focus(); area.select();
+      try {ok=document.execCommand('copy');}catch{}
+      if(ok){box.open=wasOpen; if(box.classList.contains('manual'))box.hidden=true;}
+    }
+    if(!ok){box.hidden=false;box.open=true; area.focus();area.select();}
+    note(ok?t("已复制，粘贴给能读取素材的 AI 即可。","Copied. Paste into an AI editor with access to the files."):t("请长按或按 ⌘/Ctrl + C 复制已选文字。","Select and copy the text manually."),host);
+  }
+  function example(copy) {
+    sample.innerHTML='<div class="head"><h2 id="sample-title">'+t('一遍就过？','One take?')+'</h2>'+close+'</div><p class="hint">'+t('3 个动作 · 7.5 秒 · ','3 motions · 7.5 s · ') + (publicSite?t("含透明素材直链","Direct media links included"):t("请让 AI 读取解压后的动作库文件夹","Give your AI access to the unzipped folder"))+'</p>'+promptPanel(sources,true);
+    sample.showModal(); if(copy)copyFrom(sample);
+  }
+  function showList(){
+    const rows=selection.map((id,i)=>{
+      const {a,label}=db.get(id);
+      const action=(k,name,disabled=false)=>'<button class="square" data-op="'+k+'" aria-label="'+name+label+'" '+(disabled?'disabled':'')+'>'+icon(k)+'</button>';
+      return '<li data-index="'+i+'"><img alt="" src="'+root+a.poster+'"><div><strong>'+label+'</strong><small>'+id+'</small></div>'+action('ArrowUp',t("上移","Move up "),!i)+action('ArrowDown',t("下移","Move down "),i===selection.length-1)+action('X',t("移除","Remove "))+'</li>';
+    }).join('');
+    list.innerHTML='<div class="head"><h2 id="list-title">'+t('动作清单 ','Motion list ')+'<small>'+selection.length+'</small></h2>'+close+'</div>'+(rows?
+      '<p class="hint">'+t('按出场顺序排列，复制后交给能访问','Order your clips, then give the prompt to an AI with access to ') + (publicSite?t("素材链接","the clip links"):t("动作库目录","the motion folder")) + t('的 AI。','.')+'</p><ol class="rows">'+rows+'</ol>'+promptPanel(selection):
+      '<div class="blank">'+icon('ListVideo')+'<h3>'+t('还没有选动作','Your list is empty')+'</h3><p>'+t('点动作旁的加号，就能在这里一起复制。','Use the plus button on a motion to add it here.')+'</p><button class="secondary" id="choose">'+t('去选动作 ','Browse motions ') + icon('ArrowRight')+'</button></div>');
+    if(!list.open)list.showModal();
+    if(!rows)$('#choose').onclick=()=>{list.close();if(page!=='library')location.href=$('#browse').href;else $('#query').focus();};
+  }
+  list.addEventListener('click',e=>{
+    const b=e.target.closest('[data-op]'); if(!b)return;
+    const from=Number(b.closest('li').dataset.index), op=b.dataset.op;
+    const to=op==='ArrowUp'?from-1:op==='ArrowDown'?from+1:from;
+    const [id]=selection.splice(from,1);
+    if(op!=='X')selection.splice(to,0,id);
+    const scroll=$('.rows').scrollTop;
+    sync(); showList();
+    if($('.rows')){
+      $('.rows').scrollTop=scroll;
+      const row=$('[data-index="'+Math.min(to,selection.length-1)+'"]');
+      (row.querySelector('[data-op="'+op+'"]:enabled')||row.querySelector('button:enabled')).focus({preventScroll:true});
+      row.scrollIntoView({block:'nearest'});
+    }
+  });
+  $('#tray').onclick=showList;
+  document.addEventListener('click',e=>{
+    const btn=e.target.closest('button');
+    if(btn?.hasAttribute('data-close'))btn.closest('dialog').close();
+    if(btn?.matches('.copy'))copyFrom(btn.closest('dialog'));
+    if(btn?.dataset.toggle)toggle(btn.dataset.toggle);
+    if(btn?.dataset.open)showDetail(btn.dataset.open);
+    if(e.target.matches('dialog')) {
+      const r=e.target.getBoundingClientRect();
+      if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close();
+    }
+  });
+  function showDetail(id){
+    const a=db.get(id).a, options=[db.get(a.id),...a.parts];
+    detail.innerHTML='<div class="head"><h2 id="detail-title">'+a.title+'</h2>'+close+'</div><div class="viewer"><video id="clip" muted playsinline controls preload="auto" poster="'+root+a.poster+'" src="'+root+a.video+'"></video></div><div class="parts">'+options.map(p=>'<button data-part="'+p.id+'">'+(p.id===a.id?t("整段","Full clip"):p.label)+' <small>'+Number(((p.end-p.start)/a.fps).toFixed(2))+'s</small></button>').join('')+'</div><div class="hint meta"></div><div class="pair"><button class="secondary add"></button><button class="primary one">'+icon('Copy') + t('复制提示词','Copy prompt')+'</button></div><p class="notice" role="status"></p><details class="manual" hidden><summary>'+t('完整提示词','Full prompt')+'</summary><textarea readonly aria-label="'+t('单条提示词','Motion prompt')+'"></textarea></details>';
+    const v=$('#clip');
+    let part;
+    function play(){
+      v.currentTime=part.start/a.fps;
+      v.play().catch(()=>{});
+    }
+    function setPart(code){
+      part=db.get(code);
+      all('[data-part]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.part===code));
+      $('.meta').textContent=code+'  ·  '+a.outfit+'  ·  '+a.shot+'  ·  24 fps';
+      $('.add').dataset.toggle=code; $('.manual textarea').value=promptFor([code]); $('.manual').hidden=true;
+      $('.one').onclick=async()=>{await copyFrom(detail);$('.manual').hidden=!$('.manual').open;};
+      $('.manual').open=false; detail.querySelector('.notice').textContent='';
+      sync(); if(v.readyState>=1)play(); else v.onloadedmetadata=play;
+    }
+    all('[data-part]').forEach(b=>b.onclick=()=>setPart(b.dataset.part));
+    v.onended=play;
+    v.ontimeupdate=()=>{if(!v.paused && part && (v.currentTime>=part.end/a.fps||v.currentTime<part.start/a.fps-0.05))v.currentTime=part.start/a.fps;};
+    v.onerror=()=>note(t("预览未能载入，请检查素材目录。","Preview missing. Check the media folder."),detail);
+    detail.onclose=()=>{v.onended=null; v.onloadedmetadata=null; v.pause();};
+    detail.showModal();setPart(id);
+  }
+  const thumbLoader='IntersectionObserver' in window ? new IntersectionObserver(entries=>{
+    for (const {target:img,isIntersecting} of entries) if(isIntersecting && img.isConnected){
+      thumbLoader.unobserve(img);
+      if(!img.hasAttribute('src'))img.src=img.dataset.src;
+    }
+  },{rootMargin:'110px 0px'}) : null;
+  function card(p,i){
+    const a=p.a, id=p.id;
+    const picture=home?'demo/'+a.id+'-still.webp':a.poster;
+    const color=home?'tone'+i:'mint';
+    const label=a.title+(a.id!==id?' · '+p.label:'');
+    return '<article><button class="stage '+color+'" data-open="'+id+'" aria-label="'+t("预览","Preview ") + label+'"><img data-src="'+root+picture+'" alt="" decoding="async" fetchpriority="low"><span>'+icon('Play')+'</span></button><div class="caption"><button class="name" data-open="'+id+'">'+label+'</button><button data-toggle="'+id+'" class="square pick"></button></div></article>';
+  }
+  function attach(){
+    all('.stage:not([data-bound])').forEach(btn=>{
+      btn.dataset.bound='1';
+      const img=btn.querySelector('img'), src=img.dataset.src;
+      if(thumbLoader)thumbLoader.observe(img);else img.src=src;
+      let v=null, timer;
+      function preview(){
+        if(!btn.isConnected)return;
+        const p=db.get(btn.dataset.open);
+        if(home&&!constrained){img.src=root+'demo/'+p.a.id+'.webp';return;}
+        if(!v){
+          v=document.createElement('video');
+          v.muted=true; v.loop=true; v.playsInline=true; v.src=root+p.a.video;
+          v.onloadedmetadata=()=>{if(v)v.currentTime=p.start/p.a.fps;};
+          v.ontimeupdate=()=>{if(v && v.currentTime>=p.end/p.a.fps)v.currentTime=p.start/p.a.fps;};
+          v.onplaying=()=>{if(v)v.hidden=false;}; v.hidden=true; btn.append(v);
+        }
+        v.play().catch(()=>{});
+      }
+      btn.onpointerenter=e=>{
+        if(e.pointerType==='touch'||still.matches||net?.saveData)return;
+        timer=setTimeout(preview,constrained?350:180);
+      };
+      btn.onpointerleave=()=>{
+        clearTimeout(timer);
+        if(home && img.getAttribute('src')!==src)img.src=src;
+        if(v){v.onplaying=v.ontimeupdate=v.onloadedmetadata=null;v.pause();v.removeAttribute('src');v.load();v.remove();v=null;}
+      };
+    });
+    sync();
+  }
+  if(home){
+    $('#cards').innerHTML=hot.map((id,i)=>card(db.get(id),i)).join('');
+    $('#quick').onclick=()=>example(true);
+    $('#read-example')?.addEventListener('click',()=>example(false));
+    const v=$('#story'), control=$('#toggle'), chapters=all('[data-seek]');
+    function state() {
+      control.setAttribute('aria-label',v.paused?t("播放样片","Play demo"):t("暂停样片","Pause demo"));
+      control.innerHTML=icon(v.paused?'Play':'Pause');
+    }
+    function tick(){
+      chapters.forEach(b=>{
+        const t=v.currentTime-Number(b.dataset.seek);
+        b.setAttribute('aria-pressed',t>=0&&t<2.5);
+        b.style.setProperty('--progress',Math.max(0,Math.min(100,t*40))+'%');
+      });
+    }
+    let started=false, visible=false, resume=false;
+    const run=()=>{
+      if(!v.hasAttribute('src'))v.src=v.dataset.src;
+      started=true;
+      v.play().catch(()=>{state();});
+    };
+    control.onclick=v.onclick=()=>{resume=false;v.paused?run():v.pause();};
+    v.onpause=v.onplay=state;v.ontimeupdate=tick;
+    chapters.forEach(b=>b.onclick=()=>{
+      if(!v.hasAttribute('src'))v.src=v.dataset.src;
+      v.currentTime=Number(b.dataset.seek);tick();run();
+    });
+    const pausedByOverlay=()=>{
+      if(!visible||$('dialog[open]')||document.hidden) {if(!v.paused){resume=true;v.pause();}}
+      else if(resume){resume=false;run();}
+      else if(!started&&canAutoPlay())run();
+    };
+    for(const d of all('dialog'))new MutationObserver(pausedByOverlay).observe(d,{attributes:true,attributeFilter:['open']});
+    document.addEventListener('visibilitychange',pausedByOverlay);
+    state();tick();
+    observeView(v,inView=>{visible=inView;pausedByOverlay();});
+  } else if(page==='library') {
+    const q=$('#query'), cats=$('#moreCategories');
+    let filtered=[], shown=0, active=history.state?.category||t("全部","All");
+    const items=[...startOrder.map(id=>db.get(id).a),...data.filter(a=>!startOrder.includes(a.id))];
+    const top=[t("全部","All"),t("常用表情","Expressions"),t("口播手势","Gestures"),t("情绪变化","Emotions"),t("屏幕互动","On screen"),t("日常生活","Daily life"),t("工作创作","Creative work")];
+    const rest=[...new Set(items.map(a=>a.category))].filter(k=>!top.includes(k));
+    function selectCurrent(){
+      const visible=innerWidth<370||(!cn&&innerWidth<=750)?2:innerWidth<=750?3:top.length;
+      cats.value=top.slice(0,visible).includes(active)?'':active;
+      $('#moreLabel').textContent=cats.value||t("更多分类","More");
+      $('.select').classList.toggle('active',!!cats.value);
+    }
+    window.addEventListener('resize',selectCurrent);
+    $('#filters').innerHTML=top.map(k=>'<button data-cat="'+k+'">'+k+'</button>').join('');
+    cats.innerHTML='<option value="">' + t('更多分类','More') + '</option>'+[...top,...rest].map(k=>'<option>'+k+'</option>').join('');
+    function next(){
+      const page=filtered.slice(shown,shown+30);
+      $('#cards').insertAdjacentHTML('beforeend',page.map(p=>card(p)).join('')); shown+=page.length;
+      $('#more').hidden=shown>=filtered.length;
+      $('#more').textContent=t('加载更多（','Load more (')+shown+' / '+filtered.length+t('）',')');attach();
+    }
+    function filter(){
+      const query=q.value.trim().normalize('NFKC').toLowerCase();
+      const terms=query.split(/[\s,，、]+/).filter(Boolean);
+      all('[data-cat]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===active));
+      selectCurrent();
+      try{history.replaceState({...history.state,term:q.value,category:active},'');}catch{}
+      filtered=[];
+      if (terms.length && terms.every(t=>db.has(t.toUpperCase()))) {
+        filtered=terms.map(t=>db.get(t.toUpperCase())).filter(p=>active===t("全部","All")||p.a.category===active);
+      } else for (const a of items) {
+        if(active!==t("全部","All")&&active!==a.category)continue;
+        const hay=[a.id,a.keywords,...a.parts.map(p=>p.id)].join(' ').toLowerCase();
+        if(!terms.every(t=>hay.includes(t)))continue;
+        const match=a.parts.find(p=>[p.id,p.label,p.labelEn,p.labelZh].some(v=>v.toLowerCase()===query));
+        filtered.push(db.get(match?.id||a.id));
+      }
+      filtered.sort((x,y)=>Number(y.id.toLowerCase()===query||y.label===query)-Number(x.id.toLowerCase()===query||x.label===query));
+      $('#total').textContent=filtered.length+(filtered.some(p=>p.a.id!==p.id)?t(" 个匹配结果"," matches"):t(" 个动作"," motions"));
+      $('#reset').hidden=!query&&active===t("全部","All");$('#empty').hidden=!!filtered.length;
+      thumbLoader?.disconnect();
+      $('#cards').replaceChildren();shown=0;next();
+    }
+    q.value=history.state?.term??params.get('q')??'';q.oninput=filter;
+    all('[data-cat]').forEach(b=>b.onclick=()=>{active=b.dataset.cat;filter();});
+    cats.onchange=()=>{active=cats.value||t("全部","All");filter();};
+    $('#more').onclick=next;
+    $('#reset').onclick=$('#showAll').onclick=()=>{q.value='';active=t("全部","All");filter();q.focus();};
+    document.addEventListener('keydown',e=>{if(e.key==='/'&&!$('dialog[open]')&&document.activeElement!==q&&!e.ctrlKey&&!e.metaKey){e.preventDefault();q.focus();}});
+    filter();
+  }
+  attach();
+  const movie=$('#recipe');
+  if(movie){
+    let loaded=false,resume=false;
+    function prepare(){
+      if(loaded)return;
+      loaded=true;movie.poster=movie.dataset.poster;movie.src=movie.dataset.src;
+    }
+    movie.addEventListener('pointerdown',prepare,{once:true});
+    movie.addEventListener('focus',prepare,{once:true});
+    observeView(movie,inView=>{
+      if(!inView){if(!movie.paused){resume=true;movie.pause();}return;}
+      const start=!loaded&&canAutoPlay();
+      prepare();
+      if(start||resume){resume=false;movie.play().catch(()=>{});}
+    });
+  }
+  all('[data-copy]').forEach(b=>b.onclick=async()=>{
+    const target=document.getElementById(b.dataset.copy);
+    const value=target.textContent.trim();
+    let ok=false;
+    try {await navigator.clipboard.writeText(value);ok=true;}catch{
+      const sel=window.getSelection(),range=document.createRange();
+      range.selectNodeContents(target);sel.removeAllRanges();sel.addRange(range);
+      try{ok=document.execCommand('copy');}catch{}
+      if(ok)sel.removeAllRanges();
+    }
+    note(ok?t('已复制','Copied'):t('请手动复制选中的内容','Copy the selected text manually'));
+  });
+  window.addEventListener('pageshow',e=>{if(e.persisted&&site){selection=read();sync();}});
+  window.addEventListener('storage',e=>{if(e.key===key){selection=read();sync();if(list.open)showList();}});
+})();
+
+    </script></body></html>
