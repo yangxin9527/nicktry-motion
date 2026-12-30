@@ -51,17 +51,18 @@ def _index(groups, total, zh):
 def _category(slug, category, motions, zh):
     label = category["zh" if zh else "en"]
     title = f"{label} · {len(motions)}" + (" 个动作" if zh else " motions")
-    intro = ("点击缩略图打开 MP4 预览。剪辑时选用透明 WebM，或把动作编号交给 AI 剪辑助手。"
+    intro = ("看中哪个动作，就把它的编号发给 AI。自己剪视频，选透明 WebM。"
              if zh else
-             "Select a thumbnail to open the MP4 preview. Use the transparent WebM in your edit or give the motion ID to your AI editor.")
+             "Give your AI editor the ID of a motion you like. For manual editing, use the transparent WebM.")
     headers = "| 预览 | 动作与编号 |" if zh else "| Preview | Motion and ID |"
     webm = "透明 WebM" if zh else "Transparent WebM"
     rows = []
     for motion in motions:
         name = motion["title" if zh else "titleEn"]
-        thumb = _thumbnail(motion, "../motions/" + motion["video"], name, 224)
+        # GitHub can show a raw download for MP4 blobs. Loop the action in the table itself.
+        thumb = f'<img src="loops/{motion["id"]}.webp" width="192" alt="{escape(name)}">'
         rows.append(f'| {thumb} | **{name}**<br>`{motion["id"]}`<br>'
-                    f'[{webm}](../motions/{motion["clip"]}) |')
+                    f'[MP4](../motions/{motion["video"]}) · [{webm}](../motions/{motion["clip"]}) |')
     return _page(title, _nav(slug, zh), intro, headers, rows)
 
 
@@ -86,6 +87,8 @@ def build_gallery(root):
         if not re.fullmatch(r"[A-Za-z0-9-]+", mid) or mid in seen:
             raise ValueError(f"Invalid or duplicate motion ID: {mid}")
         seen.add(mid)
+        if not (Path(root) / "gallery" / "loops" / (mid + ".webp")).is_file():
+            raise ValueError(f"Missing animated preview for {mid}")
         for key, folder, ext in (("poster", "posters", "webp"), ("video", "previews", "mp4"),
                                  ("clip", "clips", "webm")):
             path = item[key]
