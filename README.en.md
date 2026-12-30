@@ -4,7 +4,7 @@
 
 **Give a line of dialogue a reaction. Pick a gesture and hand the timing to your AI editor.**
 
-[中文](README.md) · [Install the skill](#install-the-skill) · [Make a character](#make-a-character) · [Find clips](#find-clips)
+[Pick a motion](https://nicktry.com/motions/library/) · [Create](https://nicktry.com/motions/create/) · [Home](https://nicktry.com/motions/) · [Motion index](https://nicktry.com/motions/directory/) · [Terms](https://nicktry.com/motions/terms/) · [中文](README.md) · [Install the skill](#install-the-skill) · [Make a character](#make-a-character) · [Find clips](#find-clips)
 
 [![One perfect take. Except the camera was off. Take 38!](motions/demo/story-en.gif)](motions/demo/story-en.mp4)
 

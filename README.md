@@ -4,7 +4,7 @@
 
 **给口播加点小动作。挑几个表情，让 AI 跟着台词剪。**
 
-[English](README.en.md) · [安装 Skill](#安装-skill) · [做自己的角色](#做自己的角色) · [AI 检索](#ai-检索)
+[在线选动作](https://nicktry.com/zh/motions/library/) · [制作角色](https://nicktry.com/zh/motions/create/) · [首页](https://nicktry.com/zh/motions/) · [动作索引](https://nicktry.com/zh/motions/directory/) · [使用许可](https://nicktry.com/zh/motions/terms/) · [English](README.en.md) · [安装 Skill](#安装-skill) · [做自己的角色](#做自己的角色) · [AI 检索](#ai-检索)
 
 [![这条口播，一遍就过。等一下，没按录制？第 38 遍，开拍！](motions/demo/story.gif)](motions/demo/story.mp4)
 
